@@ -1,6 +1,6 @@
 {
  "formato": "biblia-marcacoes/1",
- "exportado_em": "2026-11-07T01:54:47+00:00",
+ "exportado_em": "2026-12-03T22:00:44+00:00",
  "celebracoes": [
   {
    "id": 1,
@@ -659,6 +659,454 @@
    "arquivada": 0,
    "criado_em": "2026-11-06T13:37:17+00:00",
    "atualizado_em": "2026-11-06T13:37:17+00:00"
+  },
+  {
+   "id": 48,
+   "nome": "Domingo XXXII do Tempo Comum",
+   "cor": "Verde",
+   "tempo": "Tempo Comum",
+   "semana": 32,
+   "dia_semana": "Domingo",
+   "grau": "Domingo",
+   "preceito": 1,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:15:47+00:00",
+   "atualizado_em": "2026-11-07T03:16:12+00:00"
+  },
+  {
+   "id": 49,
+   "nome": "Domingo XXXIII do Tempo Comum",
+   "cor": "Verde",
+   "tempo": "Tempo Comum",
+   "semana": 33,
+   "dia_semana": "Domingo",
+   "grau": "Domingo",
+   "preceito": 1,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:18:21+00:00",
+   "atualizado_em": "2026-11-07T03:20:06+00:00"
+  },
+  {
+   "id": 50,
+   "nome": "Nosso Senhor Jesus Cristo, Rei do Universo",
+   "cor": "Branco",
+   "tempo": "Tempo Comum",
+   "semana": 34,
+   "dia_semana": "Domingo",
+   "grau": "Solenidade",
+   "preceito": 1,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:20:20+00:00",
+   "atualizado_em": "2026-11-07T03:20:30+00:00"
+  },
+  {
+   "id": 51,
+   "nome": "Domingo I do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 1,
+   "dia_semana": "Domingo",
+   "grau": "Domingo",
+   "preceito": 1,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:27:15+00:00",
+   "atualizado_em": "2026-11-07T03:27:15+00:00"
+  },
+  {
+   "id": 52,
+   "nome": "Domingo II do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 2,
+   "dia_semana": "Domingo",
+   "grau": "Domingo",
+   "preceito": 1,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:28:59+00:00",
+   "atualizado_em": "2026-11-07T03:28:59+00:00"
+  },
+  {
+   "id": 53,
+   "nome": "Domingo III do Advento",
+   "cor": "Rosa",
+   "tempo": "Advento",
+   "semana": 3,
+   "dia_semana": "Domingo",
+   "grau": "Domingo",
+   "preceito": 1,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:31:06+00:00",
+   "atualizado_em": "2026-12-03T19:04:58+00:00"
+  },
+  {
+   "id": 54,
+   "nome": "Domingo IV do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 4,
+   "dia_semana": "Domingo",
+   "grau": "Domingo",
+   "preceito": 1,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:38:09+00:00",
+   "atualizado_em": "2026-11-07T03:38:09+00:00"
+  },
+  {
+   "id": 55,
+   "nome": "Sagrada Familia de Jesus, Maria e José",
+   "cor": "Branco",
+   "tempo": "Natal",
+   "semana": null,
+   "dia_semana": "Domingo",
+   "grau": "Festa",
+   "preceito": 1,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:43:23+00:00",
+   "atualizado_em": "2026-11-07T03:43:23+00:00"
+  },
+  {
+   "id": 56,
+   "nome": "Santos Inocentes, mártires",
+   "cor": "Vermelho",
+   "tempo": "Natal",
+   "semana": null,
+   "dia_semana": "28",
+   "grau": "Festa",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T15:40:30+00:00",
+   "atualizado_em": "2026-11-07T15:53:04+00:00"
+  },
+  {
+   "id": 57,
+   "nome": "5º dia da Oitava do Natal",
+   "cor": "Branco",
+   "tempo": "Natal",
+   "semana": null,
+   "dia_semana": "29",
+   "grau": null,
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:29:36+00:00",
+   "atualizado_em": "2026-11-07T16:29:36+00:00"
+  },
+  {
+   "id": 58,
+   "nome": "6º dia da Oitava do Natal",
+   "cor": "Branco",
+   "tempo": "Natal",
+   "semana": null,
+   "dia_semana": "30",
+   "grau": null,
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:35:15+00:00",
+   "atualizado_em": "2026-11-07T16:35:15+00:00"
+  },
+  {
+   "id": 59,
+   "nome": "7º dia da Oitava do Natal",
+   "cor": "Branco",
+   "tempo": "Natal",
+   "semana": null,
+   "dia_semana": "30",
+   "grau": null,
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:40:11+00:00",
+   "atualizado_em": "2026-11-07T16:40:11+00:00"
+  },
+  {
+   "id": 60,
+   "nome": "Santa Maria, Mãe de Deus",
+   "cor": "Branco",
+   "tempo": "Natal",
+   "semana": null,
+   "dia_semana": "1",
+   "grau": "Solenidade",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:44:36+00:00",
+   "atualizado_em": "2026-11-07T16:44:36+00:00"
+  },
+  {
+   "id": 61,
+   "nome": "Segunda-Feira da Semana I do Tempo Comum",
+   "cor": "Verde",
+   "tempo": "Tempo Comum",
+   "semana": 1,
+   "dia_semana": "Segunda-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T20:38:23+00:00",
+   "atualizado_em": "2026-11-07T20:38:23+00:00"
+  },
+  {
+   "id": 62,
+   "nome": "Terça-Feira da Semana I do Tempo Comum",
+   "cor": "Verde",
+   "tempo": "Tempo Comum",
+   "semana": 1,
+   "dia_semana": "Terça-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T22:39:15+00:00",
+   "atualizado_em": "2026-11-07T22:39:15+00:00"
+  },
+  {
+   "id": 63,
+   "nome": "I Segunda do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 1,
+   "dia_semana": "Segunda-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:30:22+00:00",
+   "atualizado_em": "2026-12-03T18:30:22+00:00"
+  },
+  {
+   "id": 64,
+   "nome": "I Terça do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 1,
+   "dia_semana": "Terça-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:33:16+00:00",
+   "atualizado_em": "2026-12-03T18:33:16+00:00"
+  },
+  {
+   "id": 65,
+   "nome": "I Quarta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 1,
+   "dia_semana": "Quarta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:34:56+00:00",
+   "atualizado_em": "2026-12-03T18:34:56+00:00"
+  },
+  {
+   "id": 66,
+   "nome": "I Quinta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 1,
+   "dia_semana": "Quinta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:38:25+00:00",
+   "atualizado_em": "2026-12-03T18:38:25+00:00"
+  },
+  {
+   "id": 67,
+   "nome": "I Sexta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 1,
+   "dia_semana": "Sexta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:40:40+00:00",
+   "atualizado_em": "2026-12-03T18:40:40+00:00"
+  },
+  {
+   "id": 68,
+   "nome": "I Sábado do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 1,
+   "dia_semana": "Sábado",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:42:13+00:00",
+   "atualizado_em": "2026-12-03T18:42:13+00:00"
+  },
+  {
+   "id": 69,
+   "nome": "II Segunda do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 2,
+   "dia_semana": "Segunda-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:49:08+00:00",
+   "atualizado_em": "2026-12-03T18:49:08+00:00"
+  },
+  {
+   "id": 70,
+   "nome": "II Terça do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 2,
+   "dia_semana": "Terça-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:56:28+00:00",
+   "atualizado_em": "2026-12-03T18:56:28+00:00"
+  },
+  {
+   "id": 71,
+   "nome": "II Quarta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 2,
+   "dia_semana": "Quarta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:58:46+00:00",
+   "atualizado_em": "2026-12-03T18:58:46+00:00"
+  },
+  {
+   "id": 72,
+   "nome": "II Quinta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 2,
+   "dia_semana": "Quinta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:11+00:00",
+   "atualizado_em": "2026-12-03T19:00:11+00:00"
+  },
+  {
+   "id": 73,
+   "nome": "II Sexta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 2,
+   "dia_semana": "Sexta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:45+00:00",
+   "atualizado_em": "2026-12-03T19:00:45+00:00"
+  },
+  {
+   "id": 74,
+   "nome": "II Sábado do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 2,
+   "dia_semana": "Sábado",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:02:04+00:00",
+   "atualizado_em": "2026-12-03T19:02:04+00:00"
+  },
+  {
+   "id": 75,
+   "nome": "III Segunda do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 3,
+   "dia_semana": "Segunda-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:14:24+00:00",
+   "atualizado_em": "2026-12-03T19:14:24+00:00"
+  },
+  {
+   "id": 76,
+   "nome": "III Terça do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 3,
+   "dia_semana": "Terça-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:15:40+00:00",
+   "atualizado_em": "2026-12-03T19:15:40+00:00"
+  },
+  {
+   "id": 77,
+   "nome": "III Quarta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 3,
+   "dia_semana": "Quarta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:16:32+00:00",
+   "atualizado_em": "2026-12-03T19:16:32+00:00"
+  },
+  {
+   "id": 78,
+   "nome": "III Quinta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 3,
+   "dia_semana": "Quinta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:17:12+00:00",
+   "atualizado_em": "2026-12-03T19:17:12+00:00"
+  },
+  {
+   "id": 79,
+   "nome": "III Sexta do Advento",
+   "cor": "Roxo",
+   "tempo": "Advento",
+   "semana": 3,
+   "dia_semana": "Sexta-feira",
+   "grau": "Féria",
+   "preceito": 0,
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:45:59+00:00",
+   "atualizado_em": "2026-12-03T19:45:59+00:00"
   }
  ],
  "leituras": [
@@ -3553,6 +4001,2118 @@
    "arquivada": 0,
    "criado_em": "2026-11-06T13:37:30+00:00",
    "atualizado_em": "2026-11-06T13:37:30+00:00"
+  },
+  {
+   "id": 242,
+   "celebracao_id": 48,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sb 6,12-16",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:17:09+00:00",
+   "atualizado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 243,
+   "celebracao_id": 48,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 62(63),2.3-4.5-6.7-8 (R. 2b)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:17:09+00:00",
+   "atualizado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 244,
+   "celebracao_id": 48,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "1Ts 4,13-18",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:17:09+00:00",
+   "atualizado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 245,
+   "celebracao_id": 48,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 24,42a.44",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:17:09+00:00",
+   "atualizado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 246,
+   "celebracao_id": 48,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 25,1-13",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:17:09+00:00",
+   "atualizado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 247,
+   "celebracao_id": 49,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Pr 31,10-13.19-20.30-31",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:18:59+00:00",
+   "atualizado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 248,
+   "celebracao_id": 49,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 127(128),1-2.3.4-5ab (R. cf. 1a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:18:59+00:00",
+   "atualizado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 249,
+   "celebracao_id": 49,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "1Ts 5,1-6",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:18:59+00:00",
+   "atualizado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 250,
+   "celebracao_id": 49,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Jo 15,4a,5b",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:18:59+00:00",
+   "atualizado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 251,
+   "celebracao_id": 49,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 25,14-30",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:18:59+00:00",
+   "atualizado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 252,
+   "celebracao_id": 50,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Ez 34,11-12.15-17",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:21:17+00:00",
+   "atualizado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 253,
+   "celebracao_id": 50,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 22(23),1-2a.2b-3.5-6 (R. 1)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:21:17+00:00",
+   "atualizado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 254,
+   "celebracao_id": 50,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "1Cor 15,20-26.28",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:21:17+00:00",
+   "atualizado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 255,
+   "celebracao_id": 50,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mc 11,10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:21:17+00:00",
+   "atualizado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 256,
+   "celebracao_id": 50,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 25,31-46",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:21:17+00:00",
+   "atualizado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 257,
+   "celebracao_id": 51,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Is 63,16b-17.19b;64,2b-7",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:28:04+00:00",
+   "atualizado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 258,
+   "celebracao_id": 51,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Sl 79(80),2ac.3b.15-16.18-19 (R. 4)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:28:04+00:00",
+   "atualizado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 259,
+   "celebracao_id": 51,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "1Cor 1,3-9",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:28:04+00:00",
+   "atualizado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 260,
+   "celebracao_id": 51,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Sl 84,8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:28:04+00:00",
+   "atualizado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 261,
+   "celebracao_id": 51,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Mc 13,33-37",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:28:04+00:00",
+   "atualizado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 262,
+   "celebracao_id": 52,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Is 40,1-5.9-11",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:29:45+00:00",
+   "atualizado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 263,
+   "celebracao_id": 52,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Sl 84(85),9ab-10.11-12.13-14 (R. 8)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:29:45+00:00",
+   "atualizado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 264,
+   "celebracao_id": 52,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "2Pd 3,8-14",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:29:45+00:00",
+   "atualizado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 265,
+   "celebracao_id": 52,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Lc 3,4.6",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:29:45+00:00",
+   "atualizado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 266,
+   "celebracao_id": 52,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Mc 1,1-8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:29:45+00:00",
+   "atualizado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 267,
+   "celebracao_id": 53,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Is 61,1-2a.10-11",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:31:21+00:00",
+   "atualizado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 268,
+   "celebracao_id": 53,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:31:21+00:00",
+   "atualizado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 269,
+   "celebracao_id": 53,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "1Ts 5,16-24",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:31:21+00:00",
+   "atualizado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 270,
+   "celebracao_id": 53,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Is 61,1 (Lc 4,18)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:31:21+00:00",
+   "atualizado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 271,
+   "celebracao_id": 53,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Jo 1,6-8.19-28",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:31:21+00:00",
+   "atualizado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 272,
+   "celebracao_id": 54,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "2Sm 7,1-5.8b-12.14a.16",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:38:38+00:00",
+   "atualizado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 273,
+   "celebracao_id": 54,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Sl 88(89),2-3.4-5.27.29 (R. 2a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:38:38+00:00",
+   "atualizado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 274,
+   "celebracao_id": 54,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Rm 16,25-27",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:38:38+00:00",
+   "atualizado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 275,
+   "celebracao_id": 54,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Lc 1,38",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:38:38+00:00",
+   "atualizado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 276,
+   "celebracao_id": 54,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Lc 1,26-38",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:38:38+00:00",
+   "atualizado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 277,
+   "celebracao_id": 55,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Eclo 3,3-7.14-17a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:51:52+00:00",
+   "atualizado_em": "2026-11-07T03:51:52+00:00"
+  },
+  {
+   "id": 278,
+   "celebracao_id": 55,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 127(128),1-2.3.4-5 (R. cf.1)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:51:52+00:00",
+   "atualizado_em": "2026-11-07T03:51:52+00:00"
+  },
+  {
+   "id": 279,
+   "celebracao_id": 55,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Cl 3,12-21",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:51:52+00:00",
+   "atualizado_em": "2026-11-07T03:51:52+00:00"
+  },
+  {
+   "id": 280,
+   "celebracao_id": 55,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Cl 3,15a.16a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:51:52+00:00",
+   "atualizado_em": "2026-11-07T03:52:12+00:00"
+  },
+  {
+   "id": 281,
+   "celebracao_id": 55,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "B",
+   "referencia": "Lc 2,22-40",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:51:52+00:00",
+   "atualizado_em": "2026-11-07T03:52:04+00:00"
+  },
+  {
+   "id": 282,
+   "celebracao_id": 55,
+   "tipo": "outro",
+   "tipo_outro": "Primeira leitura - Alternativa",
+   "ciclo": "TODOS",
+   "referencia": "Gn 15,1-6;21,1-3",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:54:42+00:00",
+   "atualizado_em": "2026-11-07T03:54:42+00:00"
+  },
+  {
+   "id": 283,
+   "celebracao_id": 55,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 105 (104), 1b-2. 3-4. 5-6. 8-9 (R. 7a. 8a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T03:58:07+00:00",
+   "atualizado_em": "2026-11-07T03:58:07+00:00"
+  },
+  {
+   "id": 284,
+   "celebracao_id": 55,
+   "tipo": "outro",
+   "tipo_outro": "Segunda leitura - Alternativa",
+   "ciclo": "TODOS",
+   "referencia": "Hb 11,8.11-12.17-19",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T04:00:35+00:00",
+   "atualizado_em": "2026-11-07T04:00:35+00:00"
+  },
+  {
+   "id": 285,
+   "celebracao_id": 55,
+   "tipo": "outro",
+   "tipo_outro": "Aclamação ao Evangelho - Alternativa",
+   "ciclo": "TODOS",
+   "referencia": "Hb 1,1-2",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T04:01:10+00:00",
+   "atualizado_em": "2026-11-07T04:01:10+00:00"
+  },
+  {
+   "id": 286,
+   "celebracao_id": 56,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "1Jo 1,5-2,2",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T15:40:56+00:00",
+   "atualizado_em": "2026-11-07T15:40:56+00:00"
+  },
+  {
+   "id": 287,
+   "celebracao_id": 56,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 123(124),2-3.4-5.7b-8 (R. 7a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T15:40:56+00:00",
+   "atualizado_em": "2026-11-07T15:40:56+00:00"
+  },
+  {
+   "id": 288,
+   "celebracao_id": 56,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 2,13-18",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T15:40:56+00:00",
+   "atualizado_em": "2026-11-07T15:40:56+00:00"
+  },
+  {
+   "id": 289,
+   "celebracao_id": 57,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "1Jo 2,3-11",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:30:46+00:00",
+   "atualizado_em": "2026-11-07T16:30:46+00:00"
+  },
+  {
+   "id": 290,
+   "celebracao_id": 57,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 95(96),1-2a.2b-3.5b-6 (R. 11a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:30:46+00:00",
+   "atualizado_em": "2026-11-07T16:30:46+00:00"
+  },
+  {
+   "id": 291,
+   "celebracao_id": 57,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 2,32",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:30:46+00:00",
+   "atualizado_em": "2026-11-07T16:30:46+00:00"
+  },
+  {
+   "id": 292,
+   "celebracao_id": 57,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 2,22-35",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:30:46+00:00",
+   "atualizado_em": "2026-11-07T16:30:46+00:00"
+  },
+  {
+   "id": 293,
+   "celebracao_id": 58,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "1Jo 2,12-17",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:35:29+00:00",
+   "atualizado_em": "2026-11-07T16:35:29+00:00"
+  },
+  {
+   "id": 294,
+   "celebracao_id": 58,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 95(96),7-8a.8b-9.10 (R. 11a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:35:29+00:00",
+   "atualizado_em": "2026-11-07T16:35:29+00:00"
+  },
+  {
+   "id": 295,
+   "celebracao_id": 58,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 2,36-40",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:35:29+00:00",
+   "atualizado_em": "2026-11-07T16:35:29+00:00"
+  },
+  {
+   "id": 296,
+   "celebracao_id": 59,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "1Jo 2,18-21",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:40:32+00:00",
+   "atualizado_em": "2026-11-07T16:40:32+00:00"
+  },
+  {
+   "id": 297,
+   "celebracao_id": 59,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 95(96),1-2.11-12.13 (R. 11a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:40:32+00:00",
+   "atualizado_em": "2026-11-07T16:40:32+00:00"
+  },
+  {
+   "id": 298,
+   "celebracao_id": 59,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Jo 1,14a.12a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:40:32+00:00",
+   "atualizado_em": "2026-11-07T16:40:32+00:00"
+  },
+  {
+   "id": 299,
+   "celebracao_id": 59,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Jo 1,1-18",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:40:32+00:00",
+   "atualizado_em": "2026-11-07T16:40:32+00:00"
+  },
+  {
+   "id": 300,
+   "celebracao_id": 60,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Nm 6,22-27",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:44:52+00:00",
+   "atualizado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 301,
+   "celebracao_id": 60,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 66(67),2-3.5.6.8 (R. 2a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:44:52+00:00",
+   "atualizado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 302,
+   "celebracao_id": 60,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Gl 4,4-7",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:44:52+00:00",
+   "atualizado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 303,
+   "celebracao_id": 60,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Hb 1,1-2",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:44:52+00:00",
+   "atualizado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 304,
+   "celebracao_id": 60,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 2,16-21",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T16:44:52+00:00",
+   "atualizado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 305,
+   "celebracao_id": 61,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "II",
+   "referencia": "1Sm 1,1-8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T20:41:41+00:00",
+   "atualizado_em": "2026-11-07T20:41:41+00:00"
+  },
+  {
+   "id": 306,
+   "celebracao_id": 61,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "II",
+   "referencia": "Sl 115,12-13.14.17.18-19 (R. 17a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T20:41:41+00:00",
+   "atualizado_em": "2026-11-07T20:59:54+00:00"
+  },
+  {
+   "id": 307,
+   "celebracao_id": 61,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "II",
+   "referencia": "1Ts 2,13",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T20:41:41+00:00",
+   "atualizado_em": "2026-11-07T20:42:07+00:00"
+  },
+  {
+   "id": 308,
+   "celebracao_id": 61,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mc 1,14-20",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T20:41:41+00:00",
+   "atualizado_em": "2026-11-07T20:41:41+00:00"
+  },
+  {
+   "id": 309,
+   "celebracao_id": 61,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "I",
+   "referencia": "Hb 1,1-6",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T20:45:18+00:00",
+   "atualizado_em": "2026-11-07T20:45:18+00:00"
+  },
+  {
+   "id": 310,
+   "celebracao_id": 61,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "I",
+   "referencia": "Sl 96(97),1-2.6 e 7c.9 (R. cf. 7c)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T20:45:18+00:00",
+   "atualizado_em": "2026-11-07T20:45:18+00:00"
+  },
+  {
+   "id": 311,
+   "celebracao_id": 61,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "I",
+   "referencia": "Mc 1,15",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T20:45:18+00:00",
+   "atualizado_em": "2026-11-07T20:45:18+00:00"
+  },
+  {
+   "id": 312,
+   "celebracao_id": 62,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "II",
+   "referencia": "1Sm 1,9-20",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T22:40:12+00:00",
+   "atualizado_em": "2026-11-07T22:40:12+00:00"
+  },
+  {
+   "id": 313,
+   "celebracao_id": 62,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "II",
+   "referencia": "1Sm 2,1.4-5.6-7.8abcd (R. 1a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T22:40:12+00:00",
+   "atualizado_em": "2026-11-07T22:40:12+00:00"
+  },
+  {
+   "id": 314,
+   "celebracao_id": 62,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "II",
+   "referencia": "Mc 1,15",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T22:40:12+00:00",
+   "atualizado_em": "2026-11-07T22:41:55+00:00"
+  },
+  {
+   "id": 315,
+   "celebracao_id": 62,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mc 1,21b-28",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T22:40:12+00:00",
+   "atualizado_em": "2026-11-07T22:40:12+00:00"
+  },
+  {
+   "id": 316,
+   "celebracao_id": 62,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "I",
+   "referencia": "Hb 2,5-12",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T22:41:38+00:00",
+   "atualizado_em": "2026-11-07T22:41:38+00:00"
+  },
+  {
+   "id": 317,
+   "celebracao_id": 62,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "I",
+   "referencia": "Sl 8,2a e 5.6-7.8-9 (R. cf. 7)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T22:41:38+00:00",
+   "atualizado_em": "2026-11-07T22:41:38+00:00"
+  },
+  {
+   "id": 318,
+   "celebracao_id": 62,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "I",
+   "referencia": "1Ts 2,13",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T22:41:38+00:00",
+   "atualizado_em": "2026-11-07T22:41:38+00:00"
+  },
+  {
+   "id": 319,
+   "celebracao_id": 51,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Is 2,1-5",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:25:22+00:00",
+   "atualizado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 320,
+   "celebracao_id": 51,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 121(122),1-2.4-5.6-7.8-9 (R. cf. 1)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:25:22+00:00",
+   "atualizado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 321,
+   "celebracao_id": 51,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Rm 13,11-14a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:25:22+00:00",
+   "atualizado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 322,
+   "celebracao_id": 51,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 84,8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:25:22+00:00",
+   "atualizado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 323,
+   "celebracao_id": 51,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 24,37-44",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:25:22+00:00",
+   "atualizado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 324,
+   "celebracao_id": 51,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Jr 33,14-16",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:26:03+00:00",
+   "atualizado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 325,
+   "celebracao_id": 51,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Sl 24(25),4bc-5ab.8-9.10.14 (R. 1b)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:26:03+00:00",
+   "atualizado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 326,
+   "celebracao_id": 51,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "1Ts 3,12-4,2",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:26:03+00:00",
+   "atualizado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 327,
+   "celebracao_id": 51,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Sl 84,8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:26:03+00:00",
+   "atualizado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 328,
+   "celebracao_id": 51,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Lc 21,25-28.34-36",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:26:03+00:00",
+   "atualizado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 329,
+   "celebracao_id": 63,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 4,2-6",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:30:40+00:00",
+   "atualizado_em": "2026-12-03T18:30:40+00:00"
+  },
+  {
+   "id": 330,
+   "celebracao_id": 63,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 121(122),1-2.3-4a.4b-5.6-7.8-9 (R:.1)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:30:40+00:00",
+   "atualizado_em": "2026-12-03T18:30:40+00:00"
+  },
+  {
+   "id": 331,
+   "celebracao_id": 63,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Cf. Sl 79(80),4",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:30:40+00:00",
+   "atualizado_em": "2026-12-03T18:30:40+00:00"
+  },
+  {
+   "id": 332,
+   "celebracao_id": 63,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 8,5-11",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:30:40+00:00",
+   "atualizado_em": "2026-12-03T18:30:40+00:00"
+  },
+  {
+   "id": 333,
+   "celebracao_id": 64,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 11,1-10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:34:04+00:00",
+   "atualizado_em": "2026-12-03T18:34:04+00:00"
+  },
+  {
+   "id": 334,
+   "celebracao_id": 64,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 71(72),1-2.7-8.12-13.17 (R. cf. 7)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:34:04+00:00",
+   "atualizado_em": "2026-12-03T18:34:04+00:00"
+  },
+  {
+   "id": 335,
+   "celebracao_id": 64,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 10,21-24",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:34:04+00:00",
+   "atualizado_em": "2026-12-03T18:34:04+00:00"
+  },
+  {
+   "id": 336,
+   "celebracao_id": 65,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 25,6-10a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:35:37+00:00",
+   "atualizado_em": "2026-12-03T18:35:37+00:00"
+  },
+  {
+   "id": 337,
+   "celebracao_id": 65,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 22(23),1-3a.3b-4.5.6 (R. 6cd)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:35:37+00:00",
+   "atualizado_em": "2026-12-03T18:35:37+00:00"
+  },
+  {
+   "id": 338,
+   "celebracao_id": 65,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 15,29-37",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:35:37+00:00",
+   "atualizado_em": "2026-12-03T18:35:37+00:00"
+  },
+  {
+   "id": 339,
+   "celebracao_id": 66,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 26,1-6",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:39:51+00:00",
+   "atualizado_em": "2026-12-03T18:39:51+00:00"
+  },
+  {
+   "id": 340,
+   "celebracao_id": 66,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 117(118),1.8-9.19-21.25-27a (R. 26a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:39:51+00:00",
+   "atualizado_em": "2026-12-03T18:39:51+00:00"
+  },
+  {
+   "id": 341,
+   "celebracao_id": 66,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 55,6",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:39:51+00:00",
+   "atualizado_em": "2026-12-03T18:39:51+00:00"
+  },
+  {
+   "id": 342,
+   "celebracao_id": 66,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 7,21.24-27",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:39:51+00:00",
+   "atualizado_em": "2026-12-03T18:39:51+00:00"
+  },
+  {
+   "id": 343,
+   "celebracao_id": 67,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 29,17-24",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:41:24+00:00",
+   "atualizado_em": "2026-12-03T18:41:24+00:00"
+  },
+  {
+   "id": 344,
+   "celebracao_id": 67,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 26(27),1.4.13-14 (R. 1a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:41:24+00:00",
+   "atualizado_em": "2026-12-03T18:41:24+00:00"
+  },
+  {
+   "id": 345,
+   "celebracao_id": 67,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 9,27-31",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:41:24+00:00",
+   "atualizado_em": "2026-12-03T18:41:24+00:00"
+  },
+  {
+   "id": 346,
+   "celebracao_id": 68,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 30,19-21.23-26",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:42:33+00:00",
+   "atualizado_em": "2026-12-03T18:42:33+00:00"
+  },
+  {
+   "id": 347,
+   "celebracao_id": 68,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 146(147A),1-2.3-4.5-6 (R. Is 30,18)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:42:33+00:00",
+   "atualizado_em": "2026-12-03T18:42:33+00:00"
+  },
+  {
+   "id": 348,
+   "celebracao_id": 68,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 33,22",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:42:33+00:00",
+   "atualizado_em": "2026-12-03T18:42:33+00:00"
+  },
+  {
+   "id": 349,
+   "celebracao_id": 68,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 9,35-10,1.6-8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:42:33+00:00",
+   "atualizado_em": "2026-12-03T18:42:33+00:00"
+  },
+  {
+   "id": 350,
+   "celebracao_id": 52,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Jr 33,14-16",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:01+00:00",
+   "atualizado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 351,
+   "celebracao_id": 52,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Sl 24(25),4bc-5ab.8-9.10.14 (R. 1b)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:01+00:00",
+   "atualizado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 352,
+   "celebracao_id": 52,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "1Ts 3,12-4,2",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:01+00:00",
+   "atualizado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 353,
+   "celebracao_id": 52,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Sl 84,8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:01+00:00",
+   "atualizado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 354,
+   "celebracao_id": 52,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Lc 21,25-28.34-36",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:01+00:00",
+   "atualizado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 355,
+   "celebracao_id": 52,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Is 2,1-5",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:30+00:00",
+   "atualizado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 356,
+   "celebracao_id": 52,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 121(122),1-2.4-5.6-7.8-9 (R. cf. 1)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:30+00:00",
+   "atualizado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 357,
+   "celebracao_id": 52,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Rm 13,11-14a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:30+00:00",
+   "atualizado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 358,
+   "celebracao_id": 52,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 84,8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:30+00:00",
+   "atualizado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 359,
+   "celebracao_id": 52,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 24,37-44",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:47:30+00:00",
+   "atualizado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 360,
+   "celebracao_id": 69,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 35,1-10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:56:04+00:00",
+   "atualizado_em": "2026-12-03T18:56:04+00:00"
+  },
+  {
+   "id": 361,
+   "celebracao_id": 69,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 84(85),9ab-10.11-12.13-14 (R. Is 35,4d)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:56:04+00:00",
+   "atualizado_em": "2026-12-03T18:56:04+00:00"
+  },
+  {
+   "id": 362,
+   "celebracao_id": 69,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 5,17-26",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:56:04+00:00",
+   "atualizado_em": "2026-12-03T18:56:04+00:00"
+  },
+  {
+   "id": 363,
+   "celebracao_id": 70,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 40,1-11",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:58:13+00:00",
+   "atualizado_em": "2026-12-03T18:58:13+00:00"
+  },
+  {
+   "id": 364,
+   "celebracao_id": 70,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 95(96),1-2.3e10ac.11-12.13 (R. Is 40,9-10)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:58:13+00:00",
+   "atualizado_em": "2026-12-03T18:58:13+00:00"
+  },
+  {
+   "id": 365,
+   "celebracao_id": 70,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 18,12-14",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:58:13+00:00",
+   "atualizado_em": "2026-12-03T18:58:13+00:00"
+  },
+  {
+   "id": 366,
+   "celebracao_id": 71,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 40,25-31",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:59:11+00:00",
+   "atualizado_em": "2026-12-03T18:59:11+00:00"
+  },
+  {
+   "id": 367,
+   "celebracao_id": 71,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 102(103),1-2.3-4.8.10 (R. 1a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:59:11+00:00",
+   "atualizado_em": "2026-12-03T18:59:11+00:00"
+  },
+  {
+   "id": 368,
+   "celebracao_id": 71,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 11,28-30",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:59:11+00:00",
+   "atualizado_em": "2026-12-03T18:59:11+00:00"
+  },
+  {
+   "id": 369,
+   "celebracao_id": 72,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 41,13-20",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:21+00:00",
+   "atualizado_em": "2026-12-03T19:00:21+00:00"
+  },
+  {
+   "id": 370,
+   "celebracao_id": 72,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 144(145),1.9.10-11.12-13ab (R. 8)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:21+00:00",
+   "atualizado_em": "2026-12-03T19:00:21+00:00"
+  },
+  {
+   "id": 371,
+   "celebracao_id": 72,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 45,8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:21+00:00",
+   "atualizado_em": "2026-12-03T19:00:21+00:00"
+  },
+  {
+   "id": 372,
+   "celebracao_id": 72,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 11,11-15",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:21+00:00",
+   "atualizado_em": "2026-12-03T19:00:21+00:00"
+  },
+  {
+   "id": 373,
+   "celebracao_id": 73,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 48,17-19",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:51+00:00",
+   "atualizado_em": "2026-12-03T19:00:51+00:00"
+  },
+  {
+   "id": 374,
+   "celebracao_id": 73,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 1,1-2.3.4 e 6 (R. cf. Jo 8,12)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:51+00:00",
+   "atualizado_em": "2026-12-03T19:00:51+00:00"
+  },
+  {
+   "id": 375,
+   "celebracao_id": 73,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 11,16-19",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:00:51+00:00",
+   "atualizado_em": "2026-12-03T19:00:51+00:00"
+  },
+  {
+   "id": 376,
+   "celebracao_id": 74,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Eclo 48,1-4.9-11",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:02:10+00:00",
+   "atualizado_em": "2026-12-03T19:02:10+00:00"
+  },
+  {
+   "id": 377,
+   "celebracao_id": 74,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 79(80),2ac e 3b.15-16.18-19 (R. 4)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:02:10+00:00",
+   "atualizado_em": "2026-12-03T19:02:10+00:00"
+  },
+  {
+   "id": 378,
+   "celebracao_id": 74,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 3,4.6",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:02:10+00:00",
+   "atualizado_em": "2026-12-03T19:02:10+00:00"
+  },
+  {
+   "id": 379,
+   "celebracao_id": 74,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 17,10-13",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:02:10+00:00",
+   "atualizado_em": "2026-12-03T19:02:10+00:00"
+  },
+  {
+   "id": 380,
+   "celebracao_id": 53,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Sf 3,14-18a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:05:15+00:00",
+   "atualizado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 381,
+   "celebracao_id": 53,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Is 12,2-3.4bcd.5-6 (R. 6)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:05:15+00:00",
+   "atualizado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 382,
+   "celebracao_id": 53,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Fl 4,4-7",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:05:15+00:00",
+   "atualizado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 383,
+   "celebracao_id": 53,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Is 61,1",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:05:15+00:00",
+   "atualizado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 384,
+   "celebracao_id": 53,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Lc 3,10-18",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:05:15+00:00",
+   "atualizado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 385,
+   "celebracao_id": 53,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Is 35,1-6a.10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:11:12+00:00",
+   "atualizado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 386,
+   "celebracao_id": 53,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 145(146),7.8-9a.9bc-lO (R. cf. Is 35,4)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:11:12+00:00",
+   "atualizado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 387,
+   "celebracao_id": 53,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Tg 5,7-10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:11:12+00:00",
+   "atualizado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 388,
+   "celebracao_id": 53,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Is 61,1 (Lc 4,18)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:11:12+00:00",
+   "atualizado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 389,
+   "celebracao_id": 53,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 11,2-11",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:11:12+00:00",
+   "atualizado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 390,
+   "celebracao_id": 75,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Nm 24,2-7.15-17a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:14:33+00:00",
+   "atualizado_em": "2026-12-03T19:14:33+00:00"
+  },
+  {
+   "id": 391,
+   "celebracao_id": 75,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 24(25),4bc-5ab.6-7bc.8-9 (R. 4b)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:14:33+00:00",
+   "atualizado_em": "2026-12-03T19:14:33+00:00"
+  },
+  {
+   "id": 392,
+   "celebracao_id": 75,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 84(85),8",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:14:33+00:00",
+   "atualizado_em": "2026-12-03T19:14:33+00:00"
+  },
+  {
+   "id": 393,
+   "celebracao_id": 75,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 21,23-27",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:14:33+00:00",
+   "atualizado_em": "2026-12-03T19:14:33+00:00"
+  },
+  {
+   "id": 394,
+   "celebracao_id": 76,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sf 3,1-2.9-13",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:15:52+00:00",
+   "atualizado_em": "2026-12-03T19:15:52+00:00"
+  },
+  {
+   "id": 395,
+   "celebracao_id": 76,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 33(34),2-3.6-7.17-18.19 e 23 (R. 7a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:15:52+00:00",
+   "atualizado_em": "2026-12-03T19:15:52+00:00"
+  },
+  {
+   "id": 396,
+   "celebracao_id": 76,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 21,28-32",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:15:52+00:00",
+   "atualizado_em": "2026-12-03T19:15:52+00:00"
+  },
+  {
+   "id": 397,
+   "celebracao_id": 77,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 45,6b-8.18.21b-25",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:16:42+00:00",
+   "atualizado_em": "2026-12-03T19:16:42+00:00"
+  },
+  {
+   "id": 398,
+   "celebracao_id": 77,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 84(85),9ab-1O.11-12.13-14 (R. cf. Is 45,8)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:16:42+00:00",
+   "atualizado_em": "2026-12-03T19:16:42+00:00"
+  },
+  {
+   "id": 399,
+   "celebracao_id": 77,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 40,9-10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:16:42+00:00",
+   "atualizado_em": "2026-12-03T19:16:42+00:00"
+  },
+  {
+   "id": 400,
+   "celebracao_id": 77,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 7,19-23",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:16:42+00:00",
+   "atualizado_em": "2026-12-03T19:16:42+00:00"
+  },
+  {
+   "id": 401,
+   "celebracao_id": 78,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Is 54,1-10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:17:37+00:00",
+   "atualizado_em": "2026-12-03T19:17:37+00:00"
+  },
+  {
+   "id": 402,
+   "celebracao_id": 78,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 29(30),2 e 4.5-6.11.12a e 13b (R. 2a)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:17:37+00:00",
+   "atualizado_em": "2026-12-03T19:17:37+00:00"
+  },
+  {
+   "id": 403,
+   "celebracao_id": 78,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 3,4.6",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:17:37+00:00",
+   "atualizado_em": "2026-12-03T19:17:37+00:00"
+  },
+  {
+   "id": 404,
+   "celebracao_id": 78,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Lc 7,24-30",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:17:37+00:00",
+   "atualizado_em": "2026-12-03T19:17:37+00:00"
+  },
+  {
+   "id": 405,
+   "celebracao_id": 79,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Gn 49,2.8-10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:46:09+00:00",
+   "atualizado_em": "2026-12-03T19:46:09+00:00"
+  },
+  {
+   "id": 406,
+   "celebracao_id": 79,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Sl 71(72),1-2.3-4ab.7-8.17 (R. cf. 7)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:46:09+00:00",
+   "atualizado_em": "2026-12-03T19:46:09+00:00"
+  },
+  {
+   "id": 407,
+   "celebracao_id": 79,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "TODOS",
+   "referencia": "Mt 1,1-17",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:46:09+00:00",
+   "atualizado_em": "2026-12-03T19:46:09+00:00"
+  },
+  {
+   "id": 408,
+   "celebracao_id": 54,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Is 7,10-14",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:55:46+00:00",
+   "atualizado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 409,
+   "celebracao_id": 54,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Sl 23(24),1-2.3-4ab.5-6 (R. 7c.10b)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:55:46+00:00",
+   "atualizado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 410,
+   "celebracao_id": 54,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Rm 1,1-7",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:55:46+00:00",
+   "atualizado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 411,
+   "celebracao_id": 54,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 1,23",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:55:46+00:00",
+   "atualizado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 412,
+   "celebracao_id": 54,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "A",
+   "referencia": "Mt 1,18-24",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:55:46+00:00",
+   "atualizado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 413,
+   "celebracao_id": 54,
+   "tipo": "primeira",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Mq 5,1-4a",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:58:59+00:00",
+   "atualizado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 414,
+   "celebracao_id": 54,
+   "tipo": "salmo",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Sl 79(80),2ac.3b.15-16.18-19 (R. 4)",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:58:59+00:00",
+   "atualizado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 415,
+   "celebracao_id": 54,
+   "tipo": "segunda",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Hb 10,5-10",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:58:59+00:00",
+   "atualizado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 416,
+   "celebracao_id": 54,
+   "tipo": "aclamacao",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Lc 1,38",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:58:59+00:00",
+   "atualizado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 417,
+   "celebracao_id": 54,
+   "tipo": "evangelho",
+   "tipo_outro": null,
+   "ciclo": "C",
+   "referencia": "Lc 1,39-45",
+   "observacao": null,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T21:58:59+00:00",
+   "atualizado_em": "2026-12-03T21:58:59+00:00"
   }
  ],
  "pastas": [
@@ -3663,6 +6223,51 @@
    "criado_em": "2026-11-06T20:41:46+00:00",
    "atualizado_em": "2026-11-06T20:44:46+00:00",
    "cor": null
+  },
+  {
+   "id": 13,
+   "nome": "ADVENTO",
+   "pai_id": null,
+   "arquivada": 0,
+   "criado_em": "2026-11-07T04:01:42+00:00",
+   "atualizado_em": "2026-11-07T14:22:18+00:00",
+   "cor": "Roxo"
+  },
+  {
+   "id": 14,
+   "nome": "1 SEMANA",
+   "pai_id": 13,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:23:23+00:00",
+   "atualizado_em": "2026-12-03T18:23:23+00:00",
+   "cor": null
+  },
+  {
+   "id": 15,
+   "nome": "2 SEMANA",
+   "pai_id": 13,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T18:44:46+00:00",
+   "atualizado_em": "2026-12-03T18:44:46+00:00",
+   "cor": null
+  },
+  {
+   "id": 16,
+   "nome": "3 SEMANA",
+   "pai_id": 13,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T19:03:35+00:00",
+   "atualizado_em": "2026-12-03T19:03:35+00:00",
+   "cor": null
+  },
+  {
+   "id": 17,
+   "nome": "Férias",
+   "pai_id": 13,
+   "arquivada": 0,
+   "criado_em": "2026-12-03T22:00:44+00:00",
+   "atualizado_em": "2026-12-03T22:00:44+00:00",
+   "cor": null
   }
  ],
  "celebracao_pasta": [
@@ -3677,6 +6282,110 @@
   {
    "celebracao_id": 3,
    "pasta_id": 3
+  },
+  {
+   "celebracao_id": 4,
+   "pasta_id": 4
+  },
+  {
+   "celebracao_id": 6,
+   "pasta_id": 6
+  },
+  {
+   "celebracao_id": 7,
+   "pasta_id": 7
+  },
+  {
+   "celebracao_id": 51,
+   "pasta_id": 14
+  },
+  {
+   "celebracao_id": 52,
+   "pasta_id": 15
+  },
+  {
+   "celebracao_id": 53,
+   "pasta_id": 16
+  },
+  {
+   "celebracao_id": 54,
+   "pasta_id": 13
+  },
+  {
+   "celebracao_id": 61,
+   "pasta_id": 1
+  },
+  {
+   "celebracao_id": 62,
+   "pasta_id": 1
+  },
+  {
+   "celebracao_id": 63,
+   "pasta_id": 14
+  },
+  {
+   "celebracao_id": 64,
+   "pasta_id": 14
+  },
+  {
+   "celebracao_id": 65,
+   "pasta_id": 14
+  },
+  {
+   "celebracao_id": 66,
+   "pasta_id": 14
+  },
+  {
+   "celebracao_id": 67,
+   "pasta_id": 14
+  },
+  {
+   "celebracao_id": 68,
+   "pasta_id": 14
+  },
+  {
+   "celebracao_id": 69,
+   "pasta_id": 15
+  },
+  {
+   "celebracao_id": 70,
+   "pasta_id": 15
+  },
+  {
+   "celebracao_id": 71,
+   "pasta_id": 15
+  },
+  {
+   "celebracao_id": 72,
+   "pasta_id": 15
+  },
+  {
+   "celebracao_id": 73,
+   "pasta_id": 15
+  },
+  {
+   "celebracao_id": 74,
+   "pasta_id": 15
+  },
+  {
+   "celebracao_id": 75,
+   "pasta_id": 16
+  },
+  {
+   "celebracao_id": 76,
+   "pasta_id": 16
+  },
+  {
+   "celebracao_id": 77,
+   "pasta_id": 16
+  },
+  {
+   "celebracao_id": 78,
+   "pasta_id": 16
+  },
+  {
+   "celebracao_id": 79,
+   "pasta_id": 16
   }
  ],
  "historico": [
@@ -11071,6 +13780,4973 @@
     "atualizado_em": "2026-11-06T13:25:52+00:00"
    },
    "registrado_em": "2026-11-07T01:54:47+00:00"
+  },
+  {
+   "id": 386,
+   "entidade": "celebracao",
+   "entidade_id": 48,
+   "acao": "criada",
+   "snapshot": {
+    "id": 48,
+    "nome": "Domingo XXXII do Tempo Comum",
+    "cor": "Verde",
+    "tempo": null,
+    "semana": 32,
+    "dia_semana": null,
+    "grau": null,
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:15:47+00:00",
+    "atualizado_em": "2026-11-07T03:15:47+00:00"
+   },
+   "registrado_em": "2026-11-07T03:15:47+00:00"
+  },
+  {
+   "id": 387,
+   "entidade": "celebracao",
+   "entidade_id": 48,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 48,
+    "nome": "Domingo XXXII do Tempo Comum",
+    "cor": "Verde",
+    "tempo": null,
+    "semana": 32,
+    "dia_semana": null,
+    "grau": null,
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:15:47+00:00",
+    "atualizado_em": "2026-11-07T03:15:47+00:00"
+   },
+   "registrado_em": "2026-11-07T03:16:12+00:00"
+  },
+  {
+   "id": 388,
+   "entidade": "leitura",
+   "entidade_id": 242,
+   "acao": "criada",
+   "snapshot": {
+    "id": 242,
+    "celebracao_id": 48,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sb 6,12-16",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:17:09+00:00",
+    "atualizado_em": "2026-11-07T03:17:09+00:00"
+   },
+   "registrado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 389,
+   "entidade": "leitura",
+   "entidade_id": 243,
+   "acao": "criada",
+   "snapshot": {
+    "id": 243,
+    "celebracao_id": 48,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 62(63),2.3-4.5-6.7-8 (R. 2b)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:17:09+00:00",
+    "atualizado_em": "2026-11-07T03:17:09+00:00"
+   },
+   "registrado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 390,
+   "entidade": "leitura",
+   "entidade_id": 244,
+   "acao": "criada",
+   "snapshot": {
+    "id": 244,
+    "celebracao_id": 48,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "1Ts 4,13-18",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:17:09+00:00",
+    "atualizado_em": "2026-11-07T03:17:09+00:00"
+   },
+   "registrado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 391,
+   "entidade": "leitura",
+   "entidade_id": 245,
+   "acao": "criada",
+   "snapshot": {
+    "id": 245,
+    "celebracao_id": 48,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 24,42a.44",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:17:09+00:00",
+    "atualizado_em": "2026-11-07T03:17:09+00:00"
+   },
+   "registrado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 392,
+   "entidade": "leitura",
+   "entidade_id": 246,
+   "acao": "criada",
+   "snapshot": {
+    "id": 246,
+    "celebracao_id": 48,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 25,1-13",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:17:09+00:00",
+    "atualizado_em": "2026-11-07T03:17:09+00:00"
+   },
+   "registrado_em": "2026-11-07T03:17:09+00:00"
+  },
+  {
+   "id": 393,
+   "entidade": "celebracao",
+   "entidade_id": 49,
+   "acao": "criada",
+   "snapshot": {
+    "id": 49,
+    "nome": "Domingo XXXIII do Tempo Comum",
+    "cor": "Verde",
+    "tempo": "Tempo Comum",
+    "semana": 33,
+    "dia_semana": null,
+    "grau": "Domingo",
+    "preceito": 1,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:18:21+00:00",
+    "atualizado_em": "2026-11-07T03:18:21+00:00"
+   },
+   "registrado_em": "2026-11-07T03:18:21+00:00"
+  },
+  {
+   "id": 394,
+   "entidade": "leitura",
+   "entidade_id": 247,
+   "acao": "criada",
+   "snapshot": {
+    "id": 247,
+    "celebracao_id": 49,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Pr 31,10-13.19-20.30-31",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:18:59+00:00",
+    "atualizado_em": "2026-11-07T03:18:59+00:00"
+   },
+   "registrado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 395,
+   "entidade": "leitura",
+   "entidade_id": 248,
+   "acao": "criada",
+   "snapshot": {
+    "id": 248,
+    "celebracao_id": 49,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 127(128),1-2.3.4-5ab (R. cf. 1a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:18:59+00:00",
+    "atualizado_em": "2026-11-07T03:18:59+00:00"
+   },
+   "registrado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 396,
+   "entidade": "leitura",
+   "entidade_id": 249,
+   "acao": "criada",
+   "snapshot": {
+    "id": 249,
+    "celebracao_id": 49,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "1Ts 5,1-6",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:18:59+00:00",
+    "atualizado_em": "2026-11-07T03:18:59+00:00"
+   },
+   "registrado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 397,
+   "entidade": "leitura",
+   "entidade_id": 250,
+   "acao": "criada",
+   "snapshot": {
+    "id": 250,
+    "celebracao_id": 49,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Jo 15,4a,5b",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:18:59+00:00",
+    "atualizado_em": "2026-11-07T03:18:59+00:00"
+   },
+   "registrado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 398,
+   "entidade": "leitura",
+   "entidade_id": 251,
+   "acao": "criada",
+   "snapshot": {
+    "id": 251,
+    "celebracao_id": 49,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 25,14-30",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:18:59+00:00",
+    "atualizado_em": "2026-11-07T03:18:59+00:00"
+   },
+   "registrado_em": "2026-11-07T03:18:59+00:00"
+  },
+  {
+   "id": 399,
+   "entidade": "celebracao",
+   "entidade_id": 49,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 49,
+    "nome": "Domingo XXXIII do Tempo Comum",
+    "cor": "Verde",
+    "tempo": "Tempo Comum",
+    "semana": 33,
+    "dia_semana": null,
+    "grau": "Domingo",
+    "preceito": 1,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:18:21+00:00",
+    "atualizado_em": "2026-11-07T03:18:21+00:00"
+   },
+   "registrado_em": "2026-11-07T03:20:06+00:00"
+  },
+  {
+   "id": 400,
+   "entidade": "celebracao",
+   "entidade_id": 50,
+   "acao": "criada",
+   "snapshot": {
+    "id": 50,
+    "nome": "Nosso Senhor Jesus Cristo, Rei do Universo",
+    "cor": "Branco",
+    "tempo": null,
+    "semana": 34,
+    "dia_semana": "Domingo",
+    "grau": "Solenidade",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:20:20+00:00",
+    "atualizado_em": "2026-11-07T03:20:20+00:00"
+   },
+   "registrado_em": "2026-11-07T03:20:20+00:00"
+  },
+  {
+   "id": 401,
+   "entidade": "celebracao",
+   "entidade_id": 50,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 50,
+    "nome": "Nosso Senhor Jesus Cristo, Rei do Universo",
+    "cor": "Branco",
+    "tempo": null,
+    "semana": 34,
+    "dia_semana": "Domingo",
+    "grau": "Solenidade",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:20:20+00:00",
+    "atualizado_em": "2026-11-07T03:20:20+00:00"
+   },
+   "registrado_em": "2026-11-07T03:20:30+00:00"
+  },
+  {
+   "id": 402,
+   "entidade": "leitura",
+   "entidade_id": 252,
+   "acao": "criada",
+   "snapshot": {
+    "id": 252,
+    "celebracao_id": 50,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Ez 34,11-12.15-17",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:21:17+00:00",
+    "atualizado_em": "2026-11-07T03:21:17+00:00"
+   },
+   "registrado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 403,
+   "entidade": "leitura",
+   "entidade_id": 253,
+   "acao": "criada",
+   "snapshot": {
+    "id": 253,
+    "celebracao_id": 50,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 22(23),1-2a.2b-3.5-6 (R. 1)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:21:17+00:00",
+    "atualizado_em": "2026-11-07T03:21:17+00:00"
+   },
+   "registrado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 404,
+   "entidade": "leitura",
+   "entidade_id": 254,
+   "acao": "criada",
+   "snapshot": {
+    "id": 254,
+    "celebracao_id": 50,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "1Cor 15,20-26.28",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:21:17+00:00",
+    "atualizado_em": "2026-11-07T03:21:17+00:00"
+   },
+   "registrado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 405,
+   "entidade": "leitura",
+   "entidade_id": 255,
+   "acao": "criada",
+   "snapshot": {
+    "id": 255,
+    "celebracao_id": 50,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mc 11,10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:21:17+00:00",
+    "atualizado_em": "2026-11-07T03:21:17+00:00"
+   },
+   "registrado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 406,
+   "entidade": "leitura",
+   "entidade_id": 256,
+   "acao": "criada",
+   "snapshot": {
+    "id": 256,
+    "celebracao_id": 50,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 25,31-46",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:21:17+00:00",
+    "atualizado_em": "2026-11-07T03:21:17+00:00"
+   },
+   "registrado_em": "2026-11-07T03:21:17+00:00"
+  },
+  {
+   "id": 407,
+   "entidade": "celebracao",
+   "entidade_id": 51,
+   "acao": "criada",
+   "snapshot": {
+    "id": 51,
+    "nome": "Domingo I do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 1,
+    "dia_semana": "Domingo",
+    "grau": "Domingo",
+    "preceito": 1,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:27:15+00:00",
+    "atualizado_em": "2026-11-07T03:27:15+00:00"
+   },
+   "registrado_em": "2026-11-07T03:27:15+00:00"
+  },
+  {
+   "id": 408,
+   "entidade": "leitura",
+   "entidade_id": 257,
+   "acao": "criada",
+   "snapshot": {
+    "id": 257,
+    "celebracao_id": 51,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Is 63,16b-17.19b;64,2b-7",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:28:04+00:00",
+    "atualizado_em": "2026-11-07T03:28:04+00:00"
+   },
+   "registrado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 409,
+   "entidade": "leitura",
+   "entidade_id": 258,
+   "acao": "criada",
+   "snapshot": {
+    "id": 258,
+    "celebracao_id": 51,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Sl 79(80),2ac.3b.15-16.18-19 (R. 4)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:28:04+00:00",
+    "atualizado_em": "2026-11-07T03:28:04+00:00"
+   },
+   "registrado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 410,
+   "entidade": "leitura",
+   "entidade_id": 259,
+   "acao": "criada",
+   "snapshot": {
+    "id": 259,
+    "celebracao_id": 51,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "1Cor 1,3-9",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:28:04+00:00",
+    "atualizado_em": "2026-11-07T03:28:04+00:00"
+   },
+   "registrado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 411,
+   "entidade": "leitura",
+   "entidade_id": 260,
+   "acao": "criada",
+   "snapshot": {
+    "id": 260,
+    "celebracao_id": 51,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Sl 84,8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:28:04+00:00",
+    "atualizado_em": "2026-11-07T03:28:04+00:00"
+   },
+   "registrado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 412,
+   "entidade": "leitura",
+   "entidade_id": 261,
+   "acao": "criada",
+   "snapshot": {
+    "id": 261,
+    "celebracao_id": 51,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Mc 13,33-37",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:28:04+00:00",
+    "atualizado_em": "2026-11-07T03:28:04+00:00"
+   },
+   "registrado_em": "2026-11-07T03:28:04+00:00"
+  },
+  {
+   "id": 413,
+   "entidade": "celebracao",
+   "entidade_id": 52,
+   "acao": "criada",
+   "snapshot": {
+    "id": 52,
+    "nome": "Domingo II do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 2,
+    "dia_semana": "Domingo",
+    "grau": "Domingo",
+    "preceito": 1,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:28:59+00:00",
+    "atualizado_em": "2026-11-07T03:28:59+00:00"
+   },
+   "registrado_em": "2026-11-07T03:28:59+00:00"
+  },
+  {
+   "id": 414,
+   "entidade": "leitura",
+   "entidade_id": 262,
+   "acao": "criada",
+   "snapshot": {
+    "id": 262,
+    "celebracao_id": 52,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Is 40,1-5.9-11",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:29:45+00:00",
+    "atualizado_em": "2026-11-07T03:29:45+00:00"
+   },
+   "registrado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 415,
+   "entidade": "leitura",
+   "entidade_id": 263,
+   "acao": "criada",
+   "snapshot": {
+    "id": 263,
+    "celebracao_id": 52,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Sl 84(85),9ab-10.11-12.13-14 (R. 8)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:29:45+00:00",
+    "atualizado_em": "2026-11-07T03:29:45+00:00"
+   },
+   "registrado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 416,
+   "entidade": "leitura",
+   "entidade_id": 264,
+   "acao": "criada",
+   "snapshot": {
+    "id": 264,
+    "celebracao_id": 52,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "2Pd 3,8-14",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:29:45+00:00",
+    "atualizado_em": "2026-11-07T03:29:45+00:00"
+   },
+   "registrado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 417,
+   "entidade": "leitura",
+   "entidade_id": 265,
+   "acao": "criada",
+   "snapshot": {
+    "id": 265,
+    "celebracao_id": 52,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Lc 3,4.6",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:29:45+00:00",
+    "atualizado_em": "2026-11-07T03:29:45+00:00"
+   },
+   "registrado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 418,
+   "entidade": "leitura",
+   "entidade_id": 266,
+   "acao": "criada",
+   "snapshot": {
+    "id": 266,
+    "celebracao_id": 52,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Mc 1,1-8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:29:45+00:00",
+    "atualizado_em": "2026-11-07T03:29:45+00:00"
+   },
+   "registrado_em": "2026-11-07T03:29:45+00:00"
+  },
+  {
+   "id": 419,
+   "entidade": "celebracao",
+   "entidade_id": 53,
+   "acao": "criada",
+   "snapshot": {
+    "id": 53,
+    "nome": "Domingo III do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 3,
+    "dia_semana": "Domingo",
+    "grau": "Domingo",
+    "preceito": 1,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:31:06+00:00",
+    "atualizado_em": "2026-11-07T03:31:06+00:00"
+   },
+   "registrado_em": "2026-11-07T03:31:06+00:00"
+  },
+  {
+   "id": 420,
+   "entidade": "leitura",
+   "entidade_id": 267,
+   "acao": "criada",
+   "snapshot": {
+    "id": 267,
+    "celebracao_id": 53,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Is 61,1-2a.10-11",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:31:21+00:00",
+    "atualizado_em": "2026-11-07T03:31:21+00:00"
+   },
+   "registrado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 421,
+   "entidade": "leitura",
+   "entidade_id": 268,
+   "acao": "criada",
+   "snapshot": {
+    "id": 268,
+    "celebracao_id": 53,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:31:21+00:00",
+    "atualizado_em": "2026-11-07T03:31:21+00:00"
+   },
+   "registrado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 422,
+   "entidade": "leitura",
+   "entidade_id": 269,
+   "acao": "criada",
+   "snapshot": {
+    "id": 269,
+    "celebracao_id": 53,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "1Ts 5,16-24",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:31:21+00:00",
+    "atualizado_em": "2026-11-07T03:31:21+00:00"
+   },
+   "registrado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 423,
+   "entidade": "leitura",
+   "entidade_id": 270,
+   "acao": "criada",
+   "snapshot": {
+    "id": 270,
+    "celebracao_id": 53,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Is 61,1 (Lc 4,18)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:31:21+00:00",
+    "atualizado_em": "2026-11-07T03:31:21+00:00"
+   },
+   "registrado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 424,
+   "entidade": "leitura",
+   "entidade_id": 271,
+   "acao": "criada",
+   "snapshot": {
+    "id": 271,
+    "celebracao_id": 53,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Jo 1,6-8.19-28",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:31:21+00:00",
+    "atualizado_em": "2026-11-07T03:31:21+00:00"
+   },
+   "registrado_em": "2026-11-07T03:31:21+00:00"
+  },
+  {
+   "id": 425,
+   "entidade": "celebracao",
+   "entidade_id": 54,
+   "acao": "criada",
+   "snapshot": {
+    "id": 54,
+    "nome": "Domingo IV do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 4,
+    "dia_semana": "Domingo",
+    "grau": "Domingo",
+    "preceito": 1,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:38:09+00:00",
+    "atualizado_em": "2026-11-07T03:38:09+00:00"
+   },
+   "registrado_em": "2026-11-07T03:38:09+00:00"
+  },
+  {
+   "id": 426,
+   "entidade": "leitura",
+   "entidade_id": 272,
+   "acao": "criada",
+   "snapshot": {
+    "id": 272,
+    "celebracao_id": 54,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "2Sm 7,1-5.8b-12.14a.16",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:38:38+00:00",
+    "atualizado_em": "2026-11-07T03:38:38+00:00"
+   },
+   "registrado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 427,
+   "entidade": "leitura",
+   "entidade_id": 273,
+   "acao": "criada",
+   "snapshot": {
+    "id": 273,
+    "celebracao_id": 54,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Sl 88(89),2-3.4-5.27.29 (R. 2a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:38:38+00:00",
+    "atualizado_em": "2026-11-07T03:38:38+00:00"
+   },
+   "registrado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 428,
+   "entidade": "leitura",
+   "entidade_id": 274,
+   "acao": "criada",
+   "snapshot": {
+    "id": 274,
+    "celebracao_id": 54,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Rm 16,25-27",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:38:38+00:00",
+    "atualizado_em": "2026-11-07T03:38:38+00:00"
+   },
+   "registrado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 429,
+   "entidade": "leitura",
+   "entidade_id": 275,
+   "acao": "criada",
+   "snapshot": {
+    "id": 275,
+    "celebracao_id": 54,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Lc 1,38",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:38:38+00:00",
+    "atualizado_em": "2026-11-07T03:38:38+00:00"
+   },
+   "registrado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 430,
+   "entidade": "leitura",
+   "entidade_id": 276,
+   "acao": "criada",
+   "snapshot": {
+    "id": 276,
+    "celebracao_id": 54,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "B",
+    "referencia": "Lc 1,26-38",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:38:38+00:00",
+    "atualizado_em": "2026-11-07T03:38:38+00:00"
+   },
+   "registrado_em": "2026-11-07T03:38:38+00:00"
+  },
+  {
+   "id": 431,
+   "entidade": "celebracao",
+   "entidade_id": 55,
+   "acao": "criada",
+   "snapshot": {
+    "id": 55,
+    "nome": "Sagrada Familia de Jesus, Maria e José",
+    "cor": "Branco",
+    "tempo": "Natal",
+    "semana": null,
+    "dia_semana": "Domingo",
+    "grau": "Festa",
+    "preceito": 1,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:43:23+00:00",
+    "atualizado_em": "2026-11-07T03:43:23+00:00"
+   },
+   "registrado_em": "2026-11-07T03:43:23+00:00"
+  },
+  {
+   "id": 432,
+   "entidade": "leitura",
+   "entidade_id": 277,
+   "acao": "criada",
+   "snapshot": {
+    "id": 277,
+    "celebracao_id": 55,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Eclo 3,3-7.14-17a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:51:52+00:00",
+    "atualizado_em": "2026-11-07T03:51:52+00:00"
+   },
+   "registrado_em": "2026-11-07T03:51:52+00:00"
+  },
+  {
+   "id": 433,
+   "entidade": "leitura",
+   "entidade_id": 278,
+   "acao": "criada",
+   "snapshot": {
+    "id": 278,
+    "celebracao_id": 55,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 127(128),1-2.3.4-5 (R. cf.1)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:51:52+00:00",
+    "atualizado_em": "2026-11-07T03:51:52+00:00"
+   },
+   "registrado_em": "2026-11-07T03:51:52+00:00"
+  },
+  {
+   "id": 434,
+   "entidade": "leitura",
+   "entidade_id": 279,
+   "acao": "criada",
+   "snapshot": {
+    "id": 279,
+    "celebracao_id": 55,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Cl 3,12-21",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:51:52+00:00",
+    "atualizado_em": "2026-11-07T03:51:52+00:00"
+   },
+   "registrado_em": "2026-11-07T03:51:52+00:00"
+  },
+  {
+   "id": 435,
+   "entidade": "leitura",
+   "entidade_id": 280,
+   "acao": "criada",
+   "snapshot": {
+    "id": 280,
+    "celebracao_id": 55,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Cl 3,15a.16a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:51:52+00:00",
+    "atualizado_em": "2026-11-07T03:51:52+00:00"
+   },
+   "registrado_em": "2026-11-07T03:51:52+00:00"
+  },
+  {
+   "id": 436,
+   "entidade": "leitura",
+   "entidade_id": 281,
+   "acao": "criada",
+   "snapshot": {
+    "id": 281,
+    "celebracao_id": 55,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 2,22-40",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:51:52+00:00",
+    "atualizado_em": "2026-11-07T03:51:52+00:00"
+   },
+   "registrado_em": "2026-11-07T03:51:52+00:00"
+  },
+  {
+   "id": 437,
+   "entidade": "leitura",
+   "entidade_id": 281,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 281,
+    "celebracao_id": 55,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 2,22-40",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:51:52+00:00",
+    "atualizado_em": "2026-11-07T03:51:52+00:00"
+   },
+   "registrado_em": "2026-11-07T03:52:04+00:00"
+  },
+  {
+   "id": 438,
+   "entidade": "leitura",
+   "entidade_id": 280,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 280,
+    "celebracao_id": 55,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Cl 3,15a.16a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:51:52+00:00",
+    "atualizado_em": "2026-11-07T03:51:52+00:00"
+   },
+   "registrado_em": "2026-11-07T03:52:12+00:00"
+  },
+  {
+   "id": 439,
+   "entidade": "leitura",
+   "entidade_id": 282,
+   "acao": "criada",
+   "snapshot": {
+    "id": 282,
+    "celebracao_id": 55,
+    "tipo": "outro",
+    "tipo_outro": "Primeira leitura - Alternativa",
+    "ciclo": "TODOS",
+    "referencia": "Gn 15,1-6;21,1-3",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:54:42+00:00",
+    "atualizado_em": "2026-11-07T03:54:42+00:00"
+   },
+   "registrado_em": "2026-11-07T03:54:42+00:00"
+  },
+  {
+   "id": 440,
+   "entidade": "leitura",
+   "entidade_id": 283,
+   "acao": "criada",
+   "snapshot": {
+    "id": 283,
+    "celebracao_id": 55,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 105 (104), 1b-2. 3-4. 5-6. 8-9 (R. 7a. 8a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:58:07+00:00",
+    "atualizado_em": "2026-11-07T03:58:07+00:00"
+   },
+   "registrado_em": "2026-11-07T03:58:07+00:00"
+  },
+  {
+   "id": 441,
+   "entidade": "leitura",
+   "entidade_id": 284,
+   "acao": "criada",
+   "snapshot": {
+    "id": 284,
+    "celebracao_id": 55,
+    "tipo": "outro",
+    "tipo_outro": "Segunda leitura - Alternativa",
+    "ciclo": "TODOS",
+    "referencia": "Hb 11,8.11-12.17-19",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T04:00:35+00:00",
+    "atualizado_em": "2026-11-07T04:00:35+00:00"
+   },
+   "registrado_em": "2026-11-07T04:00:35+00:00"
+  },
+  {
+   "id": 442,
+   "entidade": "leitura",
+   "entidade_id": 285,
+   "acao": "criada",
+   "snapshot": {
+    "id": 285,
+    "celebracao_id": 55,
+    "tipo": "outro",
+    "tipo_outro": "Aclamação ao Evangelho - Alternativa",
+    "ciclo": "TODOS",
+    "referencia": "Hb 1,1-2",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T04:01:10+00:00",
+    "atualizado_em": "2026-11-07T04:01:10+00:00"
+   },
+   "registrado_em": "2026-11-07T04:01:10+00:00"
+  },
+  {
+   "id": 443,
+   "entidade": "pasta",
+   "entidade_id": 13,
+   "acao": "criada",
+   "snapshot": {
+    "id": 13,
+    "nome": "Advento",
+    "pai_id": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T04:01:42+00:00",
+    "atualizado_em": "2026-11-07T04:01:42+00:00",
+    "cor": null
+   },
+   "registrado_em": "2026-11-07T04:01:42+00:00"
+  },
+  {
+   "id": 444,
+   "entidade": "pasta",
+   "entidade_id": 13,
+   "acao": "cor alterada (estado anterior)",
+   "snapshot": {
+    "id": 13,
+    "nome": "Advento",
+    "pai_id": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T04:01:42+00:00",
+    "atualizado_em": "2026-11-07T04:01:42+00:00",
+    "cor": null
+   },
+   "registrado_em": "2026-11-07T14:21:54+00:00"
+  },
+  {
+   "id": 445,
+   "entidade": "pasta",
+   "entidade_id": 13,
+   "acao": "renomeada (estado anterior)",
+   "snapshot": {
+    "id": 13,
+    "nome": "Advento",
+    "pai_id": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T04:01:42+00:00",
+    "atualizado_em": "2026-11-07T14:21:54+00:00",
+    "cor": "Roxo"
+   },
+   "registrado_em": "2026-11-07T14:22:18+00:00"
+  },
+  {
+   "id": 446,
+   "entidade": "celebracao",
+   "entidade_id": 6,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Domingo V do Tempo Comum",
+    "de": "(sem pasta)",
+    "para": "TEMPO COMUM › 5 SEMANA"
+   },
+   "registrado_em": "2026-11-07T14:23:46+00:00"
+  },
+  {
+   "id": 447,
+   "entidade": "celebracao",
+   "entidade_id": 56,
+   "acao": "criada",
+   "snapshot": {
+    "id": 56,
+    "nome": "Santos Inocentes, mártires",
+    "cor": "Vermelho",
+    "tempo": "Natal",
+    "semana": null,
+    "dia_semana": null,
+    "grau": "Festa",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T15:40:30+00:00",
+    "atualizado_em": "2026-11-07T15:40:30+00:00"
+   },
+   "registrado_em": "2026-11-07T15:40:30+00:00"
+  },
+  {
+   "id": 448,
+   "entidade": "leitura",
+   "entidade_id": 286,
+   "acao": "criada",
+   "snapshot": {
+    "id": 286,
+    "celebracao_id": 56,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "1Jo 1,5-2,2",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T15:40:56+00:00",
+    "atualizado_em": "2026-11-07T15:40:56+00:00"
+   },
+   "registrado_em": "2026-11-07T15:40:56+00:00"
+  },
+  {
+   "id": 449,
+   "entidade": "leitura",
+   "entidade_id": 287,
+   "acao": "criada",
+   "snapshot": {
+    "id": 287,
+    "celebracao_id": 56,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 123(124),2-3.4-5.7b-8 (R. 7a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T15:40:56+00:00",
+    "atualizado_em": "2026-11-07T15:40:56+00:00"
+   },
+   "registrado_em": "2026-11-07T15:40:56+00:00"
+  },
+  {
+   "id": 450,
+   "entidade": "leitura",
+   "entidade_id": 288,
+   "acao": "criada",
+   "snapshot": {
+    "id": 288,
+    "celebracao_id": 56,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 2,13-18",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T15:40:56+00:00",
+    "atualizado_em": "2026-11-07T15:40:56+00:00"
+   },
+   "registrado_em": "2026-11-07T15:40:56+00:00"
+  },
+  {
+   "id": 451,
+   "entidade": "celebracao",
+   "entidade_id": 7,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Domingo VI do Tempo Comum",
+    "de": "(sem pasta)",
+    "para": "TEMPO COMUM › 6 SEMANA"
+   },
+   "registrado_em": "2026-11-07T15:42:22+00:00"
+  },
+  {
+   "id": 452,
+   "entidade": "celebracao",
+   "entidade_id": 4,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Domingo III do Tempo Comum",
+    "de": "(sem pasta)",
+    "para": "TEMPO COMUM › 3 SEMANA"
+   },
+   "registrado_em": "2026-11-07T15:43:04+00:00"
+  },
+  {
+   "id": 453,
+   "entidade": "celebracao",
+   "entidade_id": 56,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 56,
+    "nome": "Santos Inocentes, mártires",
+    "cor": "Vermelho",
+    "tempo": "Natal",
+    "semana": null,
+    "dia_semana": null,
+    "grau": "Festa",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T15:40:30+00:00",
+    "atualizado_em": "2026-11-07T15:40:30+00:00"
+   },
+   "registrado_em": "2026-11-07T15:45:33+00:00"
+  },
+  {
+   "id": 454,
+   "entidade": "celebracao",
+   "entidade_id": 56,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 56,
+    "nome": "Santos Inocentes, mártires",
+    "cor": "Vermelho",
+    "tempo": "Natal",
+    "semana": 26,
+    "dia_semana": null,
+    "grau": "Festa",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T15:40:30+00:00",
+    "atualizado_em": "2026-11-07T15:45:33+00:00"
+   },
+   "registrado_em": "2026-11-07T15:45:41+00:00"
+  },
+  {
+   "id": 455,
+   "entidade": "celebracao",
+   "entidade_id": 56,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 56,
+    "nome": "Santos Inocentes, mártires",
+    "cor": "Vermelho",
+    "tempo": "Natal",
+    "semana": null,
+    "dia_semana": null,
+    "grau": "Festa",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T15:40:30+00:00",
+    "atualizado_em": "2026-11-07T15:45:41+00:00"
+   },
+   "registrado_em": "2026-11-07T15:53:04+00:00"
+  },
+  {
+   "id": 456,
+   "entidade": "celebracao",
+   "entidade_id": 57,
+   "acao": "criada",
+   "snapshot": {
+    "id": 57,
+    "nome": "5º dia da Oitava do Natal",
+    "cor": "Branco",
+    "tempo": "Natal",
+    "semana": null,
+    "dia_semana": "29",
+    "grau": null,
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:29:36+00:00",
+    "atualizado_em": "2026-11-07T16:29:36+00:00"
+   },
+   "registrado_em": "2026-11-07T16:29:36+00:00"
+  },
+  {
+   "id": 457,
+   "entidade": "leitura",
+   "entidade_id": 289,
+   "acao": "criada",
+   "snapshot": {
+    "id": 289,
+    "celebracao_id": 57,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "1Jo 2,3-11",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:30:46+00:00",
+    "atualizado_em": "2026-11-07T16:30:46+00:00"
+   },
+   "registrado_em": "2026-11-07T16:30:46+00:00"
+  },
+  {
+   "id": 458,
+   "entidade": "leitura",
+   "entidade_id": 290,
+   "acao": "criada",
+   "snapshot": {
+    "id": 290,
+    "celebracao_id": 57,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 95(96),1-2a.2b-3.5b-6 (R. 11a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:30:46+00:00",
+    "atualizado_em": "2026-11-07T16:30:46+00:00"
+   },
+   "registrado_em": "2026-11-07T16:30:46+00:00"
+  },
+  {
+   "id": 459,
+   "entidade": "leitura",
+   "entidade_id": 291,
+   "acao": "criada",
+   "snapshot": {
+    "id": 291,
+    "celebracao_id": 57,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 2,32",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:30:46+00:00",
+    "atualizado_em": "2026-11-07T16:30:46+00:00"
+   },
+   "registrado_em": "2026-11-07T16:30:46+00:00"
+  },
+  {
+   "id": 460,
+   "entidade": "leitura",
+   "entidade_id": 292,
+   "acao": "criada",
+   "snapshot": {
+    "id": 292,
+    "celebracao_id": 57,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 2,22-35",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:30:46+00:00",
+    "atualizado_em": "2026-11-07T16:30:46+00:00"
+   },
+   "registrado_em": "2026-11-07T16:30:46+00:00"
+  },
+  {
+   "id": 461,
+   "entidade": "celebracao",
+   "entidade_id": 58,
+   "acao": "criada",
+   "snapshot": {
+    "id": 58,
+    "nome": "6º dia da Oitava do Natal",
+    "cor": "Branco",
+    "tempo": "Natal",
+    "semana": null,
+    "dia_semana": "30",
+    "grau": null,
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:35:15+00:00",
+    "atualizado_em": "2026-11-07T16:35:15+00:00"
+   },
+   "registrado_em": "2026-11-07T16:35:15+00:00"
+  },
+  {
+   "id": 462,
+   "entidade": "leitura",
+   "entidade_id": 293,
+   "acao": "criada",
+   "snapshot": {
+    "id": 293,
+    "celebracao_id": 58,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "1Jo 2,12-17",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:35:29+00:00",
+    "atualizado_em": "2026-11-07T16:35:29+00:00"
+   },
+   "registrado_em": "2026-11-07T16:35:29+00:00"
+  },
+  {
+   "id": 463,
+   "entidade": "leitura",
+   "entidade_id": 294,
+   "acao": "criada",
+   "snapshot": {
+    "id": 294,
+    "celebracao_id": 58,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 95(96),7-8a.8b-9.10 (R. 11a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:35:29+00:00",
+    "atualizado_em": "2026-11-07T16:35:29+00:00"
+   },
+   "registrado_em": "2026-11-07T16:35:29+00:00"
+  },
+  {
+   "id": 464,
+   "entidade": "leitura",
+   "entidade_id": 295,
+   "acao": "criada",
+   "snapshot": {
+    "id": 295,
+    "celebracao_id": 58,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 2,36-40",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:35:29+00:00",
+    "atualizado_em": "2026-11-07T16:35:29+00:00"
+   },
+   "registrado_em": "2026-11-07T16:35:29+00:00"
+  },
+  {
+   "id": 465,
+   "entidade": "celebracao",
+   "entidade_id": 59,
+   "acao": "criada",
+   "snapshot": {
+    "id": 59,
+    "nome": "7º dia da Oitava do Natal",
+    "cor": "Branco",
+    "tempo": "Natal",
+    "semana": null,
+    "dia_semana": "30",
+    "grau": null,
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:40:11+00:00",
+    "atualizado_em": "2026-11-07T16:40:11+00:00"
+   },
+   "registrado_em": "2026-11-07T16:40:11+00:00"
+  },
+  {
+   "id": 466,
+   "entidade": "leitura",
+   "entidade_id": 296,
+   "acao": "criada",
+   "snapshot": {
+    "id": 296,
+    "celebracao_id": 59,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "1Jo 2,18-21",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:40:32+00:00",
+    "atualizado_em": "2026-11-07T16:40:32+00:00"
+   },
+   "registrado_em": "2026-11-07T16:40:32+00:00"
+  },
+  {
+   "id": 467,
+   "entidade": "leitura",
+   "entidade_id": 297,
+   "acao": "criada",
+   "snapshot": {
+    "id": 297,
+    "celebracao_id": 59,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 95(96),1-2.11-12.13 (R. 11a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:40:32+00:00",
+    "atualizado_em": "2026-11-07T16:40:32+00:00"
+   },
+   "registrado_em": "2026-11-07T16:40:32+00:00"
+  },
+  {
+   "id": 468,
+   "entidade": "leitura",
+   "entidade_id": 298,
+   "acao": "criada",
+   "snapshot": {
+    "id": 298,
+    "celebracao_id": 59,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Jo 1,14a.12a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:40:32+00:00",
+    "atualizado_em": "2026-11-07T16:40:32+00:00"
+   },
+   "registrado_em": "2026-11-07T16:40:32+00:00"
+  },
+  {
+   "id": 469,
+   "entidade": "leitura",
+   "entidade_id": 299,
+   "acao": "criada",
+   "snapshot": {
+    "id": 299,
+    "celebracao_id": 59,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Jo 1,1-18",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:40:32+00:00",
+    "atualizado_em": "2026-11-07T16:40:32+00:00"
+   },
+   "registrado_em": "2026-11-07T16:40:32+00:00"
+  },
+  {
+   "id": 470,
+   "entidade": "celebracao",
+   "entidade_id": 60,
+   "acao": "criada",
+   "snapshot": {
+    "id": 60,
+    "nome": "Santa Maria, Mãe de Deus",
+    "cor": "Branco",
+    "tempo": "Natal",
+    "semana": null,
+    "dia_semana": "1",
+    "grau": "Solenidade",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:44:36+00:00",
+    "atualizado_em": "2026-11-07T16:44:36+00:00"
+   },
+   "registrado_em": "2026-11-07T16:44:36+00:00"
+  },
+  {
+   "id": 471,
+   "entidade": "leitura",
+   "entidade_id": 300,
+   "acao": "criada",
+   "snapshot": {
+    "id": 300,
+    "celebracao_id": 60,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Nm 6,22-27",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:44:52+00:00",
+    "atualizado_em": "2026-11-07T16:44:52+00:00"
+   },
+   "registrado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 472,
+   "entidade": "leitura",
+   "entidade_id": 301,
+   "acao": "criada",
+   "snapshot": {
+    "id": 301,
+    "celebracao_id": 60,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 66(67),2-3.5.6.8 (R. 2a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:44:52+00:00",
+    "atualizado_em": "2026-11-07T16:44:52+00:00"
+   },
+   "registrado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 473,
+   "entidade": "leitura",
+   "entidade_id": 302,
+   "acao": "criada",
+   "snapshot": {
+    "id": 302,
+    "celebracao_id": 60,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Gl 4,4-7",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:44:52+00:00",
+    "atualizado_em": "2026-11-07T16:44:52+00:00"
+   },
+   "registrado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 474,
+   "entidade": "leitura",
+   "entidade_id": 303,
+   "acao": "criada",
+   "snapshot": {
+    "id": 303,
+    "celebracao_id": 60,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Hb 1,1-2",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:44:52+00:00",
+    "atualizado_em": "2026-11-07T16:44:52+00:00"
+   },
+   "registrado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 475,
+   "entidade": "leitura",
+   "entidade_id": 304,
+   "acao": "criada",
+   "snapshot": {
+    "id": 304,
+    "celebracao_id": 60,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 2,16-21",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T16:44:52+00:00",
+    "atualizado_em": "2026-11-07T16:44:52+00:00"
+   },
+   "registrado_em": "2026-11-07T16:44:52+00:00"
+  },
+  {
+   "id": 476,
+   "entidade": "celebracao",
+   "entidade_id": 61,
+   "acao": "criada",
+   "snapshot": {
+    "id": 61,
+    "nome": "Segunda-Feira da Semana I do Tempo Comum",
+    "cor": "Verde",
+    "tempo": "Tempo Comum",
+    "semana": 1,
+    "dia_semana": "Segunda-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:38:23+00:00",
+    "atualizado_em": "2026-11-07T20:38:23+00:00"
+   },
+   "registrado_em": "2026-11-07T20:38:23+00:00"
+  },
+  {
+   "id": 477,
+   "entidade": "leitura",
+   "entidade_id": 305,
+   "acao": "criada",
+   "snapshot": {
+    "id": 305,
+    "celebracao_id": 61,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "1Sm 1,1-8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:41:41+00:00"
+   },
+   "registrado_em": "2026-11-07T20:41:41+00:00"
+  },
+  {
+   "id": 478,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "criada",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115(116B) 12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:41:41+00:00"
+   },
+   "registrado_em": "2026-11-07T20:41:41+00:00"
+  },
+  {
+   "id": 479,
+   "entidade": "leitura",
+   "entidade_id": 307,
+   "acao": "criada",
+   "snapshot": {
+    "id": 307,
+    "celebracao_id": 61,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "1Ts 2,13",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:41:41+00:00"
+   },
+   "registrado_em": "2026-11-07T20:41:41+00:00"
+  },
+  {
+   "id": 480,
+   "entidade": "leitura",
+   "entidade_id": 308,
+   "acao": "criada",
+   "snapshot": {
+    "id": 308,
+    "celebracao_id": 61,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mc 1,14-20",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:41:41+00:00"
+   },
+   "registrado_em": "2026-11-07T20:41:41+00:00"
+  },
+  {
+   "id": 481,
+   "entidade": "leitura",
+   "entidade_id": 307,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 307,
+    "celebracao_id": 61,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "1Ts 2,13",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:41:41+00:00"
+   },
+   "registrado_em": "2026-11-07T20:42:07+00:00"
+  },
+  {
+   "id": 482,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115(116B) 12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:41:41+00:00"
+   },
+   "registrado_em": "2026-11-07T20:44:02+00:00"
+  },
+  {
+   "id": 483,
+   "entidade": "leitura",
+   "entidade_id": 309,
+   "acao": "criada",
+   "snapshot": {
+    "id": 309,
+    "celebracao_id": 61,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "I",
+    "referencia": "Hb 1,1-6",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:45:18+00:00",
+    "atualizado_em": "2026-11-07T20:45:18+00:00"
+   },
+   "registrado_em": "2026-11-07T20:45:18+00:00"
+  },
+  {
+   "id": 484,
+   "entidade": "leitura",
+   "entidade_id": 310,
+   "acao": "criada",
+   "snapshot": {
+    "id": 310,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "I",
+    "referencia": "Sl 96(97),1-2.6 e 7c.9 (R. cf. 7c)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:45:18+00:00",
+    "atualizado_em": "2026-11-07T20:45:18+00:00"
+   },
+   "registrado_em": "2026-11-07T20:45:18+00:00"
+  },
+  {
+   "id": 485,
+   "entidade": "leitura",
+   "entidade_id": 311,
+   "acao": "criada",
+   "snapshot": {
+    "id": 311,
+    "celebracao_id": 61,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "I",
+    "referencia": "Mc 1,15",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:45:18+00:00",
+    "atualizado_em": "2026-11-07T20:45:18+00:00"
+   },
+   "registrado_em": "2026-11-07T20:45:18+00:00"
+  },
+  {
+   "id": 486,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115 (116), 12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:44:02+00:00"
+   },
+   "registrado_em": "2026-11-07T20:45:38+00:00"
+  },
+  {
+   "id": 487,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115 (116), 12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:45:38+00:00"
+   },
+   "registrado_em": "2026-11-07T20:45:57+00:00"
+  },
+  {
+   "id": 488,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115,12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:45:57+00:00"
+   },
+   "registrado_em": "2026-11-07T20:48:16+00:00"
+  },
+  {
+   "id": 489,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115 12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:48:16+00:00"
+   },
+   "registrado_em": "2026-11-07T20:48:37+00:00"
+  },
+  {
+   "id": 490,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl (115),12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:48:37+00:00"
+   },
+   "registrado_em": "2026-11-07T20:51:08+00:00"
+  },
+  {
+   "id": 491,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115(116),12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:51:08+00:00"
+   },
+   "registrado_em": "2026-11-07T20:56:17+00:00"
+  },
+  {
+   "id": 492,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115,12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:56:17+00:00"
+   },
+   "registrado_em": "2026-11-07T20:56:35+00:00"
+  },
+  {
+   "id": 493,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "1Sm 1",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:56:35+00:00"
+   },
+   "registrado_em": "2026-11-07T20:56:47+00:00"
+  },
+  {
+   "id": 494,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "1Sm 1,1-8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:56:47+00:00"
+   },
+   "registrado_em": "2026-11-07T20:57:33+00:00"
+  },
+  {
+   "id": 495,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 116,12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:57:33+00:00"
+   },
+   "registrado_em": "2026-11-07T20:58:21+00:00"
+  },
+  {
+   "id": 496,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115,12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:58:21+00:00"
+   },
+   "registrado_em": "2026-11-07T20:58:48+00:00"
+  },
+  {
+   "id": 497,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 95(96)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:58:48+00:00"
+   },
+   "registrado_em": "2026-11-07T20:59:10+00:00"
+  },
+  {
+   "id": 498,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 95(96),1-2",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:59:10+00:00"
+   },
+   "registrado_em": "2026-11-07T20:59:31+00:00"
+  },
+  {
+   "id": 499,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115,166-12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:59:31+00:00"
+   },
+   "registrado_em": "2026-11-07T20:59:37+00:00"
+  },
+  {
+   "id": 500,
+   "entidade": "leitura",
+   "entidade_id": 306,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 306,
+    "celebracao_id": 61,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "Sl 115-12-13.14.17.18-19 (R. 17a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T20:41:41+00:00",
+    "atualizado_em": "2026-11-07T20:59:37+00:00"
+   },
+   "registrado_em": "2026-11-07T20:59:54+00:00"
+  },
+  {
+   "id": 501,
+   "entidade": "celebracao",
+   "entidade_id": 62,
+   "acao": "criada",
+   "snapshot": {
+    "id": 62,
+    "nome": "Terça-Feira da Semana I do Tempo Comum",
+    "cor": "Verde",
+    "tempo": "Tempo Comum",
+    "semana": 1,
+    "dia_semana": "Terça-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:39:15+00:00",
+    "atualizado_em": "2026-11-07T22:39:15+00:00"
+   },
+   "registrado_em": "2026-11-07T22:39:15+00:00"
+  },
+  {
+   "id": 502,
+   "entidade": "leitura",
+   "entidade_id": 312,
+   "acao": "criada",
+   "snapshot": {
+    "id": 312,
+    "celebracao_id": 62,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "1Sm 1,9-20",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:40:12+00:00",
+    "atualizado_em": "2026-11-07T22:40:12+00:00"
+   },
+   "registrado_em": "2026-11-07T22:40:12+00:00"
+  },
+  {
+   "id": 503,
+   "entidade": "leitura",
+   "entidade_id": 313,
+   "acao": "criada",
+   "snapshot": {
+    "id": 313,
+    "celebracao_id": 62,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "II",
+    "referencia": "1Sm 2,1.4-5.6-7.8abcd (R. 1a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:40:12+00:00",
+    "atualizado_em": "2026-11-07T22:40:12+00:00"
+   },
+   "registrado_em": "2026-11-07T22:40:12+00:00"
+  },
+  {
+   "id": 504,
+   "entidade": "leitura",
+   "entidade_id": 314,
+   "acao": "criada",
+   "snapshot": {
+    "id": 314,
+    "celebracao_id": 62,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mc 1,15",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:40:12+00:00",
+    "atualizado_em": "2026-11-07T22:40:12+00:00"
+   },
+   "registrado_em": "2026-11-07T22:40:12+00:00"
+  },
+  {
+   "id": 505,
+   "entidade": "leitura",
+   "entidade_id": 315,
+   "acao": "criada",
+   "snapshot": {
+    "id": 315,
+    "celebracao_id": 62,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mc 1,21b-28",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:40:12+00:00",
+    "atualizado_em": "2026-11-07T22:40:12+00:00"
+   },
+   "registrado_em": "2026-11-07T22:40:12+00:00"
+  },
+  {
+   "id": 506,
+   "entidade": "leitura",
+   "entidade_id": 316,
+   "acao": "criada",
+   "snapshot": {
+    "id": 316,
+    "celebracao_id": 62,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "I",
+    "referencia": "Hb 2,5-12",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:41:38+00:00",
+    "atualizado_em": "2026-11-07T22:41:38+00:00"
+   },
+   "registrado_em": "2026-11-07T22:41:38+00:00"
+  },
+  {
+   "id": 507,
+   "entidade": "leitura",
+   "entidade_id": 317,
+   "acao": "criada",
+   "snapshot": {
+    "id": 317,
+    "celebracao_id": 62,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "I",
+    "referencia": "Sl 8,2a e 5.6-7.8-9 (R. cf. 7)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:41:38+00:00",
+    "atualizado_em": "2026-11-07T22:41:38+00:00"
+   },
+   "registrado_em": "2026-11-07T22:41:38+00:00"
+  },
+  {
+   "id": 508,
+   "entidade": "leitura",
+   "entidade_id": 318,
+   "acao": "criada",
+   "snapshot": {
+    "id": 318,
+    "celebracao_id": 62,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "I",
+    "referencia": "1Ts 2,13",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:41:38+00:00",
+    "atualizado_em": "2026-11-07T22:41:38+00:00"
+   },
+   "registrado_em": "2026-11-07T22:41:38+00:00"
+  },
+  {
+   "id": 509,
+   "entidade": "leitura",
+   "entidade_id": 314,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 314,
+    "celebracao_id": 62,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mc 1,15",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T22:40:12+00:00",
+    "atualizado_em": "2026-11-07T22:40:12+00:00"
+   },
+   "registrado_em": "2026-11-07T22:41:55+00:00"
+  },
+  {
+   "id": 510,
+   "entidade": "celebracao",
+   "entidade_id": 61,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Segunda-Feira da Semana I do Tempo Comum",
+    "de": "(sem pasta)",
+    "para": "TEMPO COMUM › 1 SEMANA"
+   },
+   "registrado_em": "2026-11-17T01:12:48+00:00"
+  },
+  {
+   "id": 511,
+   "entidade": "celebracao",
+   "entidade_id": 62,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Terça-Feira da Semana I do Tempo Comum",
+    "de": "(sem pasta)",
+    "para": "TEMPO COMUM › 1 SEMANA"
+   },
+   "registrado_em": "2026-11-17T01:12:48+00:00"
+  },
+  {
+   "id": 512,
+   "entidade": "pasta",
+   "entidade_id": 14,
+   "acao": "criada",
+   "snapshot": {
+    "id": 14,
+    "nome": "1 SEMANA",
+    "pai_id": 13,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:23:23+00:00",
+    "atualizado_em": "2026-12-03T18:23:23+00:00",
+    "cor": null
+   },
+   "registrado_em": "2026-12-03T18:23:23+00:00"
+  },
+  {
+   "id": 513,
+   "entidade": "celebracao",
+   "entidade_id": 51,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Domingo I do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 1 SEMANA"
+   },
+   "registrado_em": "2026-12-03T18:23:48+00:00"
+  },
+  {
+   "id": 514,
+   "entidade": "leitura",
+   "entidade_id": 319,
+   "acao": "criada",
+   "snapshot": {
+    "id": 319,
+    "celebracao_id": 51,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Is 2,1-5",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:25:22+00:00",
+    "atualizado_em": "2026-12-03T18:25:22+00:00"
+   },
+   "registrado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 515,
+   "entidade": "leitura",
+   "entidade_id": 320,
+   "acao": "criada",
+   "snapshot": {
+    "id": 320,
+    "celebracao_id": 51,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 121(122),1-2.4-5.6-7.8-9 (R. cf. 1)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:25:22+00:00",
+    "atualizado_em": "2026-12-03T18:25:22+00:00"
+   },
+   "registrado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 516,
+   "entidade": "leitura",
+   "entidade_id": 321,
+   "acao": "criada",
+   "snapshot": {
+    "id": 321,
+    "celebracao_id": 51,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Rm 13,11-14a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:25:22+00:00",
+    "atualizado_em": "2026-12-03T18:25:22+00:00"
+   },
+   "registrado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 517,
+   "entidade": "leitura",
+   "entidade_id": 322,
+   "acao": "criada",
+   "snapshot": {
+    "id": 322,
+    "celebracao_id": 51,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 84,8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:25:22+00:00",
+    "atualizado_em": "2026-12-03T18:25:22+00:00"
+   },
+   "registrado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 518,
+   "entidade": "leitura",
+   "entidade_id": 323,
+   "acao": "criada",
+   "snapshot": {
+    "id": 323,
+    "celebracao_id": 51,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 24,37-44",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:25:22+00:00",
+    "atualizado_em": "2026-12-03T18:25:22+00:00"
+   },
+   "registrado_em": "2026-12-03T18:25:22+00:00"
+  },
+  {
+   "id": 519,
+   "entidade": "leitura",
+   "entidade_id": 324,
+   "acao": "criada",
+   "snapshot": {
+    "id": 324,
+    "celebracao_id": 51,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Jr 33,14-16",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:26:03+00:00",
+    "atualizado_em": "2026-12-03T18:26:03+00:00"
+   },
+   "registrado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 520,
+   "entidade": "leitura",
+   "entidade_id": 325,
+   "acao": "criada",
+   "snapshot": {
+    "id": 325,
+    "celebracao_id": 51,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Sl 24(25),4bc-5ab.8-9.10.14 (R. 1b)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:26:03+00:00",
+    "atualizado_em": "2026-12-03T18:26:03+00:00"
+   },
+   "registrado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 521,
+   "entidade": "leitura",
+   "entidade_id": 326,
+   "acao": "criada",
+   "snapshot": {
+    "id": 326,
+    "celebracao_id": 51,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "1Ts 3,12-4,2",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:26:03+00:00",
+    "atualizado_em": "2026-12-03T18:26:03+00:00"
+   },
+   "registrado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 522,
+   "entidade": "leitura",
+   "entidade_id": 327,
+   "acao": "criada",
+   "snapshot": {
+    "id": 327,
+    "celebracao_id": 51,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Sl 84,8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:26:03+00:00",
+    "atualizado_em": "2026-12-03T18:26:03+00:00"
+   },
+   "registrado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 523,
+   "entidade": "leitura",
+   "entidade_id": 328,
+   "acao": "criada",
+   "snapshot": {
+    "id": 328,
+    "celebracao_id": 51,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Lc 21,25-28.34-36",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:26:03+00:00",
+    "atualizado_em": "2026-12-03T18:26:03+00:00"
+   },
+   "registrado_em": "2026-12-03T18:26:03+00:00"
+  },
+  {
+   "id": 524,
+   "entidade": "celebracao",
+   "entidade_id": 63,
+   "acao": "criada",
+   "snapshot": {
+    "id": 63,
+    "nome": "I Segunda do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 1,
+    "dia_semana": "Segunda-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:30:22+00:00",
+    "atualizado_em": "2026-12-03T18:30:22+00:00"
+   },
+   "registrado_em": "2026-12-03T18:30:22+00:00"
+  },
+  {
+   "id": 525,
+   "entidade": "leitura",
+   "entidade_id": 329,
+   "acao": "criada",
+   "snapshot": {
+    "id": 329,
+    "celebracao_id": 63,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 4,2-6",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:30:40+00:00",
+    "atualizado_em": "2026-12-03T18:30:40+00:00"
+   },
+   "registrado_em": "2026-12-03T18:30:40+00:00"
+  },
+  {
+   "id": 526,
+   "entidade": "leitura",
+   "entidade_id": 330,
+   "acao": "criada",
+   "snapshot": {
+    "id": 330,
+    "celebracao_id": 63,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 121(122),1-2.3-4a.4b-5.6-7.8-9 (R:.1)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:30:40+00:00",
+    "atualizado_em": "2026-12-03T18:30:40+00:00"
+   },
+   "registrado_em": "2026-12-03T18:30:40+00:00"
+  },
+  {
+   "id": 527,
+   "entidade": "leitura",
+   "entidade_id": 331,
+   "acao": "criada",
+   "snapshot": {
+    "id": 331,
+    "celebracao_id": 63,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Cf. Sl 79(80),4",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:30:40+00:00",
+    "atualizado_em": "2026-12-03T18:30:40+00:00"
+   },
+   "registrado_em": "2026-12-03T18:30:40+00:00"
+  },
+  {
+   "id": 528,
+   "entidade": "leitura",
+   "entidade_id": 332,
+   "acao": "criada",
+   "snapshot": {
+    "id": 332,
+    "celebracao_id": 63,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 8,5-11",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:30:40+00:00",
+    "atualizado_em": "2026-12-03T18:30:40+00:00"
+   },
+   "registrado_em": "2026-12-03T18:30:40+00:00"
+  },
+  {
+   "id": 529,
+   "entidade": "celebracao",
+   "entidade_id": 64,
+   "acao": "criada",
+   "snapshot": {
+    "id": 64,
+    "nome": "I Terça do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 1,
+    "dia_semana": "Terça-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:33:16+00:00",
+    "atualizado_em": "2026-12-03T18:33:16+00:00"
+   },
+   "registrado_em": "2026-12-03T18:33:16+00:00"
+  },
+  {
+   "id": 530,
+   "entidade": "leitura",
+   "entidade_id": 333,
+   "acao": "criada",
+   "snapshot": {
+    "id": 333,
+    "celebracao_id": 64,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 11,1-10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:34:04+00:00",
+    "atualizado_em": "2026-12-03T18:34:04+00:00"
+   },
+   "registrado_em": "2026-12-03T18:34:04+00:00"
+  },
+  {
+   "id": 531,
+   "entidade": "leitura",
+   "entidade_id": 334,
+   "acao": "criada",
+   "snapshot": {
+    "id": 334,
+    "celebracao_id": 64,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 71(72),1-2.7-8.12-13.17 (R. cf. 7)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:34:04+00:00",
+    "atualizado_em": "2026-12-03T18:34:04+00:00"
+   },
+   "registrado_em": "2026-12-03T18:34:04+00:00"
+  },
+  {
+   "id": 532,
+   "entidade": "leitura",
+   "entidade_id": 335,
+   "acao": "criada",
+   "snapshot": {
+    "id": 335,
+    "celebracao_id": 64,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 10,21-24",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:34:04+00:00",
+    "atualizado_em": "2026-12-03T18:34:04+00:00"
+   },
+   "registrado_em": "2026-12-03T18:34:04+00:00"
+  },
+  {
+   "id": 533,
+   "entidade": "celebracao",
+   "entidade_id": 65,
+   "acao": "criada",
+   "snapshot": {
+    "id": 65,
+    "nome": "I Quarta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 1,
+    "dia_semana": "Quarta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:34:56+00:00",
+    "atualizado_em": "2026-12-03T18:34:56+00:00"
+   },
+   "registrado_em": "2026-12-03T18:34:56+00:00"
+  },
+  {
+   "id": 534,
+   "entidade": "leitura",
+   "entidade_id": 336,
+   "acao": "criada",
+   "snapshot": {
+    "id": 336,
+    "celebracao_id": 65,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 25,6-10a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:35:37+00:00",
+    "atualizado_em": "2026-12-03T18:35:37+00:00"
+   },
+   "registrado_em": "2026-12-03T18:35:37+00:00"
+  },
+  {
+   "id": 535,
+   "entidade": "leitura",
+   "entidade_id": 337,
+   "acao": "criada",
+   "snapshot": {
+    "id": 337,
+    "celebracao_id": 65,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 22(23),1-3a.3b-4.5.6 (R. 6cd)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:35:37+00:00",
+    "atualizado_em": "2026-12-03T18:35:37+00:00"
+   },
+   "registrado_em": "2026-12-03T18:35:37+00:00"
+  },
+  {
+   "id": 536,
+   "entidade": "leitura",
+   "entidade_id": 338,
+   "acao": "criada",
+   "snapshot": {
+    "id": 338,
+    "celebracao_id": 65,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 15,29-37",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:35:37+00:00",
+    "atualizado_em": "2026-12-03T18:35:37+00:00"
+   },
+   "registrado_em": "2026-12-03T18:35:37+00:00"
+  },
+  {
+   "id": 537,
+   "entidade": "celebracao",
+   "entidade_id": 66,
+   "acao": "criada",
+   "snapshot": {
+    "id": 66,
+    "nome": "I Quinta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 1,
+    "dia_semana": "Quinta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:38:25+00:00",
+    "atualizado_em": "2026-12-03T18:38:25+00:00"
+   },
+   "registrado_em": "2026-12-03T18:38:25+00:00"
+  },
+  {
+   "id": 538,
+   "entidade": "leitura",
+   "entidade_id": 339,
+   "acao": "criada",
+   "snapshot": {
+    "id": 339,
+    "celebracao_id": 66,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 26,1-6",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:39:51+00:00",
+    "atualizado_em": "2026-12-03T18:39:51+00:00"
+   },
+   "registrado_em": "2026-12-03T18:39:51+00:00"
+  },
+  {
+   "id": 539,
+   "entidade": "leitura",
+   "entidade_id": 340,
+   "acao": "criada",
+   "snapshot": {
+    "id": 340,
+    "celebracao_id": 66,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 117(118),1.8-9.19-21.25-27a (R. 26a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:39:51+00:00",
+    "atualizado_em": "2026-12-03T18:39:51+00:00"
+   },
+   "registrado_em": "2026-12-03T18:39:51+00:00"
+  },
+  {
+   "id": 540,
+   "entidade": "leitura",
+   "entidade_id": 341,
+   "acao": "criada",
+   "snapshot": {
+    "id": 341,
+    "celebracao_id": 66,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 55,6",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:39:51+00:00",
+    "atualizado_em": "2026-12-03T18:39:51+00:00"
+   },
+   "registrado_em": "2026-12-03T18:39:51+00:00"
+  },
+  {
+   "id": 541,
+   "entidade": "leitura",
+   "entidade_id": 342,
+   "acao": "criada",
+   "snapshot": {
+    "id": 342,
+    "celebracao_id": 66,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 7,21.24-27",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:39:51+00:00",
+    "atualizado_em": "2026-12-03T18:39:51+00:00"
+   },
+   "registrado_em": "2026-12-03T18:39:51+00:00"
+  },
+  {
+   "id": 542,
+   "entidade": "celebracao",
+   "entidade_id": 67,
+   "acao": "criada",
+   "snapshot": {
+    "id": 67,
+    "nome": "I Sexta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 1,
+    "dia_semana": "Sexta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:40:40+00:00",
+    "atualizado_em": "2026-12-03T18:40:40+00:00"
+   },
+   "registrado_em": "2026-12-03T18:40:40+00:00"
+  },
+  {
+   "id": 543,
+   "entidade": "leitura",
+   "entidade_id": 343,
+   "acao": "criada",
+   "snapshot": {
+    "id": 343,
+    "celebracao_id": 67,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 29,17-24",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:41:24+00:00",
+    "atualizado_em": "2026-12-03T18:41:24+00:00"
+   },
+   "registrado_em": "2026-12-03T18:41:24+00:00"
+  },
+  {
+   "id": 544,
+   "entidade": "leitura",
+   "entidade_id": 344,
+   "acao": "criada",
+   "snapshot": {
+    "id": 344,
+    "celebracao_id": 67,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 26(27),1.4.13-14 (R. 1a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:41:24+00:00",
+    "atualizado_em": "2026-12-03T18:41:24+00:00"
+   },
+   "registrado_em": "2026-12-03T18:41:24+00:00"
+  },
+  {
+   "id": 545,
+   "entidade": "leitura",
+   "entidade_id": 345,
+   "acao": "criada",
+   "snapshot": {
+    "id": 345,
+    "celebracao_id": 67,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 9,27-31",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:41:24+00:00",
+    "atualizado_em": "2026-12-03T18:41:24+00:00"
+   },
+   "registrado_em": "2026-12-03T18:41:24+00:00"
+  },
+  {
+   "id": 546,
+   "entidade": "celebracao",
+   "entidade_id": 68,
+   "acao": "criada",
+   "snapshot": {
+    "id": 68,
+    "nome": "I Sábado do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 1,
+    "dia_semana": "Sábado",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:42:13+00:00",
+    "atualizado_em": "2026-12-03T18:42:13+00:00"
+   },
+   "registrado_em": "2026-12-03T18:42:13+00:00"
+  },
+  {
+   "id": 547,
+   "entidade": "leitura",
+   "entidade_id": 346,
+   "acao": "criada",
+   "snapshot": {
+    "id": 346,
+    "celebracao_id": 68,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 30,19-21.23-26",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:42:33+00:00",
+    "atualizado_em": "2026-12-03T18:42:33+00:00"
+   },
+   "registrado_em": "2026-12-03T18:42:33+00:00"
+  },
+  {
+   "id": 548,
+   "entidade": "leitura",
+   "entidade_id": 347,
+   "acao": "criada",
+   "snapshot": {
+    "id": 347,
+    "celebracao_id": 68,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 146(147A),1-2.3-4.5-6 (R. Is 30,18)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:42:33+00:00",
+    "atualizado_em": "2026-12-03T18:42:33+00:00"
+   },
+   "registrado_em": "2026-12-03T18:42:33+00:00"
+  },
+  {
+   "id": 549,
+   "entidade": "leitura",
+   "entidade_id": 348,
+   "acao": "criada",
+   "snapshot": {
+    "id": 348,
+    "celebracao_id": 68,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 33,22",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:42:33+00:00",
+    "atualizado_em": "2026-12-03T18:42:33+00:00"
+   },
+   "registrado_em": "2026-12-03T18:42:33+00:00"
+  },
+  {
+   "id": 550,
+   "entidade": "leitura",
+   "entidade_id": 349,
+   "acao": "criada",
+   "snapshot": {
+    "id": 349,
+    "celebracao_id": 68,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 9,35-10,1.6-8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:42:33+00:00",
+    "atualizado_em": "2026-12-03T18:42:33+00:00"
+   },
+   "registrado_em": "2026-12-03T18:42:33+00:00"
+  },
+  {
+   "id": 551,
+   "entidade": "celebracao",
+   "entidade_id": 64,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "I Terça do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 1 SEMANA"
+   },
+   "registrado_em": "2026-12-03T18:44:20+00:00"
+  },
+  {
+   "id": 552,
+   "entidade": "celebracao",
+   "entidade_id": 67,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "I Sexta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 1 SEMANA"
+   },
+   "registrado_em": "2026-12-03T18:44:20+00:00"
+  },
+  {
+   "id": 553,
+   "entidade": "celebracao",
+   "entidade_id": 65,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "I Quarta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 1 SEMANA"
+   },
+   "registrado_em": "2026-12-03T18:44:20+00:00"
+  },
+  {
+   "id": 554,
+   "entidade": "celebracao",
+   "entidade_id": 66,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "I Quinta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 1 SEMANA"
+   },
+   "registrado_em": "2026-12-03T18:44:20+00:00"
+  },
+  {
+   "id": 555,
+   "entidade": "celebracao",
+   "entidade_id": 68,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "I Sábado do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 1 SEMANA"
+   },
+   "registrado_em": "2026-12-03T18:44:20+00:00"
+  },
+  {
+   "id": 556,
+   "entidade": "celebracao",
+   "entidade_id": 63,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "I Segunda do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 1 SEMANA"
+   },
+   "registrado_em": "2026-12-03T18:44:20+00:00"
+  },
+  {
+   "id": 557,
+   "entidade": "pasta",
+   "entidade_id": 15,
+   "acao": "criada",
+   "snapshot": {
+    "id": 15,
+    "nome": "2 SEMANA",
+    "pai_id": 13,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:44:46+00:00",
+    "atualizado_em": "2026-12-03T18:44:46+00:00",
+    "cor": null
+   },
+   "registrado_em": "2026-12-03T18:44:46+00:00"
+  },
+  {
+   "id": 558,
+   "entidade": "celebracao",
+   "entidade_id": 52,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Domingo II do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 2 SEMANA"
+   },
+   "registrado_em": "2026-12-03T18:45:12+00:00"
+  },
+  {
+   "id": 559,
+   "entidade": "leitura",
+   "entidade_id": 350,
+   "acao": "criada",
+   "snapshot": {
+    "id": 350,
+    "celebracao_id": 52,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Jr 33,14-16",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:01+00:00",
+    "atualizado_em": "2026-12-03T18:47:01+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 560,
+   "entidade": "leitura",
+   "entidade_id": 351,
+   "acao": "criada",
+   "snapshot": {
+    "id": 351,
+    "celebracao_id": 52,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Sl 24(25),4bc-5ab.8-9.10.14 (R. 1b)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:01+00:00",
+    "atualizado_em": "2026-12-03T18:47:01+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 561,
+   "entidade": "leitura",
+   "entidade_id": 352,
+   "acao": "criada",
+   "snapshot": {
+    "id": 352,
+    "celebracao_id": 52,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "1Ts 3,12-4,2",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:01+00:00",
+    "atualizado_em": "2026-12-03T18:47:01+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 562,
+   "entidade": "leitura",
+   "entidade_id": 353,
+   "acao": "criada",
+   "snapshot": {
+    "id": 353,
+    "celebracao_id": 52,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Sl 84,8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:01+00:00",
+    "atualizado_em": "2026-12-03T18:47:01+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 563,
+   "entidade": "leitura",
+   "entidade_id": 354,
+   "acao": "criada",
+   "snapshot": {
+    "id": 354,
+    "celebracao_id": 52,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Lc 21,25-28.34-36",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:01+00:00",
+    "atualizado_em": "2026-12-03T18:47:01+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:01+00:00"
+  },
+  {
+   "id": 564,
+   "entidade": "leitura",
+   "entidade_id": 355,
+   "acao": "criada",
+   "snapshot": {
+    "id": 355,
+    "celebracao_id": 52,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Is 2,1-5",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:30+00:00",
+    "atualizado_em": "2026-12-03T18:47:30+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 565,
+   "entidade": "leitura",
+   "entidade_id": 356,
+   "acao": "criada",
+   "snapshot": {
+    "id": 356,
+    "celebracao_id": 52,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 121(122),1-2.4-5.6-7.8-9 (R. cf. 1)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:30+00:00",
+    "atualizado_em": "2026-12-03T18:47:30+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 566,
+   "entidade": "leitura",
+   "entidade_id": 357,
+   "acao": "criada",
+   "snapshot": {
+    "id": 357,
+    "celebracao_id": 52,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Rm 13,11-14a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:30+00:00",
+    "atualizado_em": "2026-12-03T18:47:30+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 567,
+   "entidade": "leitura",
+   "entidade_id": 358,
+   "acao": "criada",
+   "snapshot": {
+    "id": 358,
+    "celebracao_id": 52,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 84,8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:30+00:00",
+    "atualizado_em": "2026-12-03T18:47:30+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 568,
+   "entidade": "leitura",
+   "entidade_id": 359,
+   "acao": "criada",
+   "snapshot": {
+    "id": 359,
+    "celebracao_id": 52,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 24,37-44",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:47:30+00:00",
+    "atualizado_em": "2026-12-03T18:47:30+00:00"
+   },
+   "registrado_em": "2026-12-03T18:47:30+00:00"
+  },
+  {
+   "id": 569,
+   "entidade": "celebracao",
+   "entidade_id": 69,
+   "acao": "criada",
+   "snapshot": {
+    "id": 69,
+    "nome": "II Segunda do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 2,
+    "dia_semana": "Segunda-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:49:08+00:00",
+    "atualizado_em": "2026-12-03T18:49:08+00:00"
+   },
+   "registrado_em": "2026-12-03T18:49:08+00:00"
+  },
+  {
+   "id": 570,
+   "entidade": "leitura",
+   "entidade_id": 360,
+   "acao": "criada",
+   "snapshot": {
+    "id": 360,
+    "celebracao_id": 69,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 35,1-10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:56:04+00:00",
+    "atualizado_em": "2026-12-03T18:56:04+00:00"
+   },
+   "registrado_em": "2026-12-03T18:56:04+00:00"
+  },
+  {
+   "id": 571,
+   "entidade": "leitura",
+   "entidade_id": 361,
+   "acao": "criada",
+   "snapshot": {
+    "id": 361,
+    "celebracao_id": 69,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 84(85),9ab-10.11-12.13-14 (R. Is 35,4d)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:56:04+00:00",
+    "atualizado_em": "2026-12-03T18:56:04+00:00"
+   },
+   "registrado_em": "2026-12-03T18:56:04+00:00"
+  },
+  {
+   "id": 572,
+   "entidade": "leitura",
+   "entidade_id": 362,
+   "acao": "criada",
+   "snapshot": {
+    "id": 362,
+    "celebracao_id": 69,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 5,17-26",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:56:04+00:00",
+    "atualizado_em": "2026-12-03T18:56:04+00:00"
+   },
+   "registrado_em": "2026-12-03T18:56:04+00:00"
+  },
+  {
+   "id": 573,
+   "entidade": "celebracao",
+   "entidade_id": 70,
+   "acao": "criada",
+   "snapshot": {
+    "id": 70,
+    "nome": "II Terça do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 2,
+    "dia_semana": "Terça-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:56:28+00:00",
+    "atualizado_em": "2026-12-03T18:56:28+00:00"
+   },
+   "registrado_em": "2026-12-03T18:56:28+00:00"
+  },
+  {
+   "id": 574,
+   "entidade": "leitura",
+   "entidade_id": 363,
+   "acao": "criada",
+   "snapshot": {
+    "id": 363,
+    "celebracao_id": 70,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 40,1-11",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:58:13+00:00",
+    "atualizado_em": "2026-12-03T18:58:13+00:00"
+   },
+   "registrado_em": "2026-12-03T18:58:13+00:00"
+  },
+  {
+   "id": 575,
+   "entidade": "leitura",
+   "entidade_id": 364,
+   "acao": "criada",
+   "snapshot": {
+    "id": 364,
+    "celebracao_id": 70,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 95(96),1-2.3e10ac.11-12.13 (R. Is 40,9-10)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:58:13+00:00",
+    "atualizado_em": "2026-12-03T18:58:13+00:00"
+   },
+   "registrado_em": "2026-12-03T18:58:13+00:00"
+  },
+  {
+   "id": 576,
+   "entidade": "leitura",
+   "entidade_id": 365,
+   "acao": "criada",
+   "snapshot": {
+    "id": 365,
+    "celebracao_id": 70,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 18,12-14",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:58:13+00:00",
+    "atualizado_em": "2026-12-03T18:58:13+00:00"
+   },
+   "registrado_em": "2026-12-03T18:58:13+00:00"
+  },
+  {
+   "id": 577,
+   "entidade": "celebracao",
+   "entidade_id": 71,
+   "acao": "criada",
+   "snapshot": {
+    "id": 71,
+    "nome": "II Quarta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 2,
+    "dia_semana": "Quarta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:58:46+00:00",
+    "atualizado_em": "2026-12-03T18:58:46+00:00"
+   },
+   "registrado_em": "2026-12-03T18:58:46+00:00"
+  },
+  {
+   "id": 578,
+   "entidade": "leitura",
+   "entidade_id": 366,
+   "acao": "criada",
+   "snapshot": {
+    "id": 366,
+    "celebracao_id": 71,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 40,25-31",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:59:11+00:00",
+    "atualizado_em": "2026-12-03T18:59:11+00:00"
+   },
+   "registrado_em": "2026-12-03T18:59:11+00:00"
+  },
+  {
+   "id": 579,
+   "entidade": "leitura",
+   "entidade_id": 367,
+   "acao": "criada",
+   "snapshot": {
+    "id": 367,
+    "celebracao_id": 71,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 102(103),1-2.3-4.8.10 (R. 1a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:59:11+00:00",
+    "atualizado_em": "2026-12-03T18:59:11+00:00"
+   },
+   "registrado_em": "2026-12-03T18:59:11+00:00"
+  },
+  {
+   "id": 580,
+   "entidade": "leitura",
+   "entidade_id": 368,
+   "acao": "criada",
+   "snapshot": {
+    "id": 368,
+    "celebracao_id": 71,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 11,28-30",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T18:59:11+00:00",
+    "atualizado_em": "2026-12-03T18:59:11+00:00"
+   },
+   "registrado_em": "2026-12-03T18:59:11+00:00"
+  },
+  {
+   "id": 581,
+   "entidade": "celebracao",
+   "entidade_id": 72,
+   "acao": "criada",
+   "snapshot": {
+    "id": 72,
+    "nome": "II Quinta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 2,
+    "dia_semana": "Quinta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:11+00:00",
+    "atualizado_em": "2026-12-03T19:00:11+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:11+00:00"
+  },
+  {
+   "id": 582,
+   "entidade": "leitura",
+   "entidade_id": 369,
+   "acao": "criada",
+   "snapshot": {
+    "id": 369,
+    "celebracao_id": 72,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 41,13-20",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:21+00:00",
+    "atualizado_em": "2026-12-03T19:00:21+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:21+00:00"
+  },
+  {
+   "id": 583,
+   "entidade": "leitura",
+   "entidade_id": 370,
+   "acao": "criada",
+   "snapshot": {
+    "id": 370,
+    "celebracao_id": 72,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 144(145),1.9.10-11.12-13ab (R. 8)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:21+00:00",
+    "atualizado_em": "2026-12-03T19:00:21+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:21+00:00"
+  },
+  {
+   "id": 584,
+   "entidade": "leitura",
+   "entidade_id": 371,
+   "acao": "criada",
+   "snapshot": {
+    "id": 371,
+    "celebracao_id": 72,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 45,8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:21+00:00",
+    "atualizado_em": "2026-12-03T19:00:21+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:21+00:00"
+  },
+  {
+   "id": 585,
+   "entidade": "leitura",
+   "entidade_id": 372,
+   "acao": "criada",
+   "snapshot": {
+    "id": 372,
+    "celebracao_id": 72,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 11,11-15",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:21+00:00",
+    "atualizado_em": "2026-12-03T19:00:21+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:21+00:00"
+  },
+  {
+   "id": 586,
+   "entidade": "celebracao",
+   "entidade_id": 73,
+   "acao": "criada",
+   "snapshot": {
+    "id": 73,
+    "nome": "II Sexta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 2,
+    "dia_semana": "Sexta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:45+00:00",
+    "atualizado_em": "2026-12-03T19:00:45+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:45+00:00"
+  },
+  {
+   "id": 587,
+   "entidade": "leitura",
+   "entidade_id": 373,
+   "acao": "criada",
+   "snapshot": {
+    "id": 373,
+    "celebracao_id": 73,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 48,17-19",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:51+00:00",
+    "atualizado_em": "2026-12-03T19:00:51+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:51+00:00"
+  },
+  {
+   "id": 588,
+   "entidade": "leitura",
+   "entidade_id": 374,
+   "acao": "criada",
+   "snapshot": {
+    "id": 374,
+    "celebracao_id": 73,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 1,1-2.3.4 e 6 (R. cf. Jo 8,12)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:51+00:00",
+    "atualizado_em": "2026-12-03T19:00:51+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:51+00:00"
+  },
+  {
+   "id": 589,
+   "entidade": "leitura",
+   "entidade_id": 375,
+   "acao": "criada",
+   "snapshot": {
+    "id": 375,
+    "celebracao_id": 73,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 11,16-19",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:00:51+00:00",
+    "atualizado_em": "2026-12-03T19:00:51+00:00"
+   },
+   "registrado_em": "2026-12-03T19:00:51+00:00"
+  },
+  {
+   "id": 590,
+   "entidade": "celebracao",
+   "entidade_id": 74,
+   "acao": "criada",
+   "snapshot": {
+    "id": 74,
+    "nome": "II Sábado do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 2,
+    "dia_semana": "Sábado",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:02:04+00:00",
+    "atualizado_em": "2026-12-03T19:02:04+00:00"
+   },
+   "registrado_em": "2026-12-03T19:02:04+00:00"
+  },
+  {
+   "id": 591,
+   "entidade": "leitura",
+   "entidade_id": 376,
+   "acao": "criada",
+   "snapshot": {
+    "id": 376,
+    "celebracao_id": 74,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Eclo 48,1-4.9-11",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:02:10+00:00",
+    "atualizado_em": "2026-12-03T19:02:10+00:00"
+   },
+   "registrado_em": "2026-12-03T19:02:10+00:00"
+  },
+  {
+   "id": 592,
+   "entidade": "leitura",
+   "entidade_id": 377,
+   "acao": "criada",
+   "snapshot": {
+    "id": 377,
+    "celebracao_id": 74,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 79(80),2ac e 3b.15-16.18-19 (R. 4)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:02:10+00:00",
+    "atualizado_em": "2026-12-03T19:02:10+00:00"
+   },
+   "registrado_em": "2026-12-03T19:02:10+00:00"
+  },
+  {
+   "id": 593,
+   "entidade": "leitura",
+   "entidade_id": 378,
+   "acao": "criada",
+   "snapshot": {
+    "id": 378,
+    "celebracao_id": 74,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 3,4.6",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:02:10+00:00",
+    "atualizado_em": "2026-12-03T19:02:10+00:00"
+   },
+   "registrado_em": "2026-12-03T19:02:10+00:00"
+  },
+  {
+   "id": 594,
+   "entidade": "leitura",
+   "entidade_id": 379,
+   "acao": "criada",
+   "snapshot": {
+    "id": 379,
+    "celebracao_id": 74,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 17,10-13",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:02:10+00:00",
+    "atualizado_em": "2026-12-03T19:02:10+00:00"
+   },
+   "registrado_em": "2026-12-03T19:02:10+00:00"
+  },
+  {
+   "id": 595,
+   "entidade": "celebracao",
+   "entidade_id": 69,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "II Segunda do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 2 SEMANA"
+   },
+   "registrado_em": "2026-12-03T19:02:37+00:00"
+  },
+  {
+   "id": 596,
+   "entidade": "celebracao",
+   "entidade_id": 70,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "II Terça do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 2 SEMANA"
+   },
+   "registrado_em": "2026-12-03T19:02:37+00:00"
+  },
+  {
+   "id": 597,
+   "entidade": "celebracao",
+   "entidade_id": 71,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "II Quarta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 2 SEMANA"
+   },
+   "registrado_em": "2026-12-03T19:02:37+00:00"
+  },
+  {
+   "id": 598,
+   "entidade": "celebracao",
+   "entidade_id": 72,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "II Quinta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 2 SEMANA"
+   },
+   "registrado_em": "2026-12-03T19:02:37+00:00"
+  },
+  {
+   "id": 599,
+   "entidade": "celebracao",
+   "entidade_id": 73,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "II Sexta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 2 SEMANA"
+   },
+   "registrado_em": "2026-12-03T19:02:37+00:00"
+  },
+  {
+   "id": 600,
+   "entidade": "celebracao",
+   "entidade_id": 74,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "II Sábado do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 2 SEMANA"
+   },
+   "registrado_em": "2026-12-03T19:02:37+00:00"
+  },
+  {
+   "id": 601,
+   "entidade": "pasta",
+   "entidade_id": 16,
+   "acao": "criada",
+   "snapshot": {
+    "id": 16,
+    "nome": "3 SEMANA",
+    "pai_id": 13,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:03:35+00:00",
+    "atualizado_em": "2026-12-03T19:03:35+00:00",
+    "cor": null
+   },
+   "registrado_em": "2026-12-03T19:03:35+00:00"
+  },
+  {
+   "id": 602,
+   "entidade": "celebracao",
+   "entidade_id": 53,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Domingo III do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 3 SEMANA"
+   },
+   "registrado_em": "2026-12-03T19:03:53+00:00"
+  },
+  {
+   "id": 603,
+   "entidade": "celebracao",
+   "entidade_id": 53,
+   "acao": "editada (estado anterior)",
+   "snapshot": {
+    "id": 53,
+    "nome": "Domingo III do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 3,
+    "dia_semana": "Domingo",
+    "grau": "Domingo",
+    "preceito": 1,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-11-07T03:31:06+00:00",
+    "atualizado_em": "2026-11-07T03:31:06+00:00"
+   },
+   "registrado_em": "2026-12-03T19:04:58+00:00"
+  },
+  {
+   "id": 604,
+   "entidade": "leitura",
+   "entidade_id": 380,
+   "acao": "criada",
+   "snapshot": {
+    "id": 380,
+    "celebracao_id": 53,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Sf 3,14-18a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:05:15+00:00",
+    "atualizado_em": "2026-12-03T19:05:15+00:00"
+   },
+   "registrado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 605,
+   "entidade": "leitura",
+   "entidade_id": 381,
+   "acao": "criada",
+   "snapshot": {
+    "id": 381,
+    "celebracao_id": 53,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Is 12,2-3.4bcd.5-6 (R. 6)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:05:15+00:00",
+    "atualizado_em": "2026-12-03T19:05:15+00:00"
+   },
+   "registrado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 606,
+   "entidade": "leitura",
+   "entidade_id": 382,
+   "acao": "criada",
+   "snapshot": {
+    "id": 382,
+    "celebracao_id": 53,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Fl 4,4-7",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:05:15+00:00",
+    "atualizado_em": "2026-12-03T19:05:15+00:00"
+   },
+   "registrado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 607,
+   "entidade": "leitura",
+   "entidade_id": 383,
+   "acao": "criada",
+   "snapshot": {
+    "id": 383,
+    "celebracao_id": 53,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Is 61,1",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:05:15+00:00",
+    "atualizado_em": "2026-12-03T19:05:15+00:00"
+   },
+   "registrado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 608,
+   "entidade": "leitura",
+   "entidade_id": 384,
+   "acao": "criada",
+   "snapshot": {
+    "id": 384,
+    "celebracao_id": 53,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Lc 3,10-18",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:05:15+00:00",
+    "atualizado_em": "2026-12-03T19:05:15+00:00"
+   },
+   "registrado_em": "2026-12-03T19:05:15+00:00"
+  },
+  {
+   "id": 609,
+   "entidade": "leitura",
+   "entidade_id": 385,
+   "acao": "criada",
+   "snapshot": {
+    "id": 385,
+    "celebracao_id": 53,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Is 35,1-6a.10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:11:12+00:00",
+    "atualizado_em": "2026-12-03T19:11:12+00:00"
+   },
+   "registrado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 610,
+   "entidade": "leitura",
+   "entidade_id": 386,
+   "acao": "criada",
+   "snapshot": {
+    "id": 386,
+    "celebracao_id": 53,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 145(146),7.8-9a.9bc-lO (R. cf. Is 35,4)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:11:12+00:00",
+    "atualizado_em": "2026-12-03T19:11:12+00:00"
+   },
+   "registrado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 611,
+   "entidade": "leitura",
+   "entidade_id": 387,
+   "acao": "criada",
+   "snapshot": {
+    "id": 387,
+    "celebracao_id": 53,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Tg 5,7-10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:11:12+00:00",
+    "atualizado_em": "2026-12-03T19:11:12+00:00"
+   },
+   "registrado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 612,
+   "entidade": "leitura",
+   "entidade_id": 388,
+   "acao": "criada",
+   "snapshot": {
+    "id": 388,
+    "celebracao_id": 53,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Is 61,1 (Lc 4,18)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:11:12+00:00",
+    "atualizado_em": "2026-12-03T19:11:12+00:00"
+   },
+   "registrado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 613,
+   "entidade": "leitura",
+   "entidade_id": 389,
+   "acao": "criada",
+   "snapshot": {
+    "id": 389,
+    "celebracao_id": 53,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 11,2-11",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:11:12+00:00",
+    "atualizado_em": "2026-12-03T19:11:12+00:00"
+   },
+   "registrado_em": "2026-12-03T19:11:12+00:00"
+  },
+  {
+   "id": 614,
+   "entidade": "celebracao",
+   "entidade_id": 75,
+   "acao": "criada",
+   "snapshot": {
+    "id": 75,
+    "nome": "III Segunda do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 3,
+    "dia_semana": "Segunda-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:14:24+00:00",
+    "atualizado_em": "2026-12-03T19:14:24+00:00"
+   },
+   "registrado_em": "2026-12-03T19:14:24+00:00"
+  },
+  {
+   "id": 615,
+   "entidade": "leitura",
+   "entidade_id": 390,
+   "acao": "criada",
+   "snapshot": {
+    "id": 390,
+    "celebracao_id": 75,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Nm 24,2-7.15-17a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:14:33+00:00",
+    "atualizado_em": "2026-12-03T19:14:33+00:00"
+   },
+   "registrado_em": "2026-12-03T19:14:33+00:00"
+  },
+  {
+   "id": 616,
+   "entidade": "leitura",
+   "entidade_id": 391,
+   "acao": "criada",
+   "snapshot": {
+    "id": 391,
+    "celebracao_id": 75,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 24(25),4bc-5ab.6-7bc.8-9 (R. 4b)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:14:33+00:00",
+    "atualizado_em": "2026-12-03T19:14:33+00:00"
+   },
+   "registrado_em": "2026-12-03T19:14:33+00:00"
+  },
+  {
+   "id": 617,
+   "entidade": "leitura",
+   "entidade_id": 392,
+   "acao": "criada",
+   "snapshot": {
+    "id": 392,
+    "celebracao_id": 75,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 84(85),8",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:14:33+00:00",
+    "atualizado_em": "2026-12-03T19:14:33+00:00"
+   },
+   "registrado_em": "2026-12-03T19:14:33+00:00"
+  },
+  {
+   "id": 618,
+   "entidade": "leitura",
+   "entidade_id": 393,
+   "acao": "criada",
+   "snapshot": {
+    "id": 393,
+    "celebracao_id": 75,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 21,23-27",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:14:33+00:00",
+    "atualizado_em": "2026-12-03T19:14:33+00:00"
+   },
+   "registrado_em": "2026-12-03T19:14:33+00:00"
+  },
+  {
+   "id": 619,
+   "entidade": "celebracao",
+   "entidade_id": 76,
+   "acao": "criada",
+   "snapshot": {
+    "id": 76,
+    "nome": "III Terça do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 3,
+    "dia_semana": "Terça-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:15:40+00:00",
+    "atualizado_em": "2026-12-03T19:15:40+00:00"
+   },
+   "registrado_em": "2026-12-03T19:15:40+00:00"
+  },
+  {
+   "id": 620,
+   "entidade": "leitura",
+   "entidade_id": 394,
+   "acao": "criada",
+   "snapshot": {
+    "id": 394,
+    "celebracao_id": 76,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sf 3,1-2.9-13",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:15:52+00:00",
+    "atualizado_em": "2026-12-03T19:15:52+00:00"
+   },
+   "registrado_em": "2026-12-03T19:15:52+00:00"
+  },
+  {
+   "id": 621,
+   "entidade": "leitura",
+   "entidade_id": 395,
+   "acao": "criada",
+   "snapshot": {
+    "id": 395,
+    "celebracao_id": 76,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 33(34),2-3.6-7.17-18.19 e 23 (R. 7a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:15:52+00:00",
+    "atualizado_em": "2026-12-03T19:15:52+00:00"
+   },
+   "registrado_em": "2026-12-03T19:15:52+00:00"
+  },
+  {
+   "id": 622,
+   "entidade": "leitura",
+   "entidade_id": 396,
+   "acao": "criada",
+   "snapshot": {
+    "id": 396,
+    "celebracao_id": 76,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 21,28-32",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:15:52+00:00",
+    "atualizado_em": "2026-12-03T19:15:52+00:00"
+   },
+   "registrado_em": "2026-12-03T19:15:52+00:00"
+  },
+  {
+   "id": 623,
+   "entidade": "celebracao",
+   "entidade_id": 77,
+   "acao": "criada",
+   "snapshot": {
+    "id": 77,
+    "nome": "III Quarta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 3,
+    "dia_semana": "Quarta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:16:32+00:00",
+    "atualizado_em": "2026-12-03T19:16:32+00:00"
+   },
+   "registrado_em": "2026-12-03T19:16:32+00:00"
+  },
+  {
+   "id": 624,
+   "entidade": "leitura",
+   "entidade_id": 397,
+   "acao": "criada",
+   "snapshot": {
+    "id": 397,
+    "celebracao_id": 77,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 45,6b-8.18.21b-25",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:16:42+00:00",
+    "atualizado_em": "2026-12-03T19:16:42+00:00"
+   },
+   "registrado_em": "2026-12-03T19:16:42+00:00"
+  },
+  {
+   "id": 625,
+   "entidade": "leitura",
+   "entidade_id": 398,
+   "acao": "criada",
+   "snapshot": {
+    "id": 398,
+    "celebracao_id": 77,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 84(85),9ab-1O.11-12.13-14 (R. cf. Is 45,8)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:16:42+00:00",
+    "atualizado_em": "2026-12-03T19:16:42+00:00"
+   },
+   "registrado_em": "2026-12-03T19:16:42+00:00"
+  },
+  {
+   "id": 626,
+   "entidade": "leitura",
+   "entidade_id": 399,
+   "acao": "criada",
+   "snapshot": {
+    "id": 399,
+    "celebracao_id": 77,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 40,9-10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:16:42+00:00",
+    "atualizado_em": "2026-12-03T19:16:42+00:00"
+   },
+   "registrado_em": "2026-12-03T19:16:42+00:00"
+  },
+  {
+   "id": 627,
+   "entidade": "leitura",
+   "entidade_id": 400,
+   "acao": "criada",
+   "snapshot": {
+    "id": 400,
+    "celebracao_id": 77,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 7,19-23",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:16:42+00:00",
+    "atualizado_em": "2026-12-03T19:16:42+00:00"
+   },
+   "registrado_em": "2026-12-03T19:16:42+00:00"
+  },
+  {
+   "id": 628,
+   "entidade": "celebracao",
+   "entidade_id": 78,
+   "acao": "criada",
+   "snapshot": {
+    "id": 78,
+    "nome": "III Quinta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 3,
+    "dia_semana": "Quinta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:17:12+00:00",
+    "atualizado_em": "2026-12-03T19:17:12+00:00"
+   },
+   "registrado_em": "2026-12-03T19:17:12+00:00"
+  },
+  {
+   "id": 629,
+   "entidade": "leitura",
+   "entidade_id": 401,
+   "acao": "criada",
+   "snapshot": {
+    "id": 401,
+    "celebracao_id": 78,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Is 54,1-10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:17:37+00:00",
+    "atualizado_em": "2026-12-03T19:17:37+00:00"
+   },
+   "registrado_em": "2026-12-03T19:17:37+00:00"
+  },
+  {
+   "id": 630,
+   "entidade": "leitura",
+   "entidade_id": 402,
+   "acao": "criada",
+   "snapshot": {
+    "id": 402,
+    "celebracao_id": 78,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 29(30),2 e 4.5-6.11.12a e 13b (R. 2a)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:17:37+00:00",
+    "atualizado_em": "2026-12-03T19:17:37+00:00"
+   },
+   "registrado_em": "2026-12-03T19:17:37+00:00"
+  },
+  {
+   "id": 631,
+   "entidade": "leitura",
+   "entidade_id": 403,
+   "acao": "criada",
+   "snapshot": {
+    "id": 403,
+    "celebracao_id": 78,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 3,4.6",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:17:37+00:00",
+    "atualizado_em": "2026-12-03T19:17:37+00:00"
+   },
+   "registrado_em": "2026-12-03T19:17:37+00:00"
+  },
+  {
+   "id": 632,
+   "entidade": "leitura",
+   "entidade_id": 404,
+   "acao": "criada",
+   "snapshot": {
+    "id": 404,
+    "celebracao_id": 78,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Lc 7,24-30",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:17:37+00:00",
+    "atualizado_em": "2026-12-03T19:17:37+00:00"
+   },
+   "registrado_em": "2026-12-03T19:17:37+00:00"
+  },
+  {
+   "id": 633,
+   "entidade": "celebracao",
+   "entidade_id": 79,
+   "acao": "criada",
+   "snapshot": {
+    "id": 79,
+    "nome": "III Sexta do Advento",
+    "cor": "Roxo",
+    "tempo": "Advento",
+    "semana": 3,
+    "dia_semana": "Sexta-feira",
+    "grau": "Féria",
+    "preceito": 0,
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:45:59+00:00",
+    "atualizado_em": "2026-12-03T19:45:59+00:00"
+   },
+   "registrado_em": "2026-12-03T19:45:59+00:00"
+  },
+  {
+   "id": 634,
+   "entidade": "leitura",
+   "entidade_id": 405,
+   "acao": "criada",
+   "snapshot": {
+    "id": 405,
+    "celebracao_id": 79,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Gn 49,2.8-10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:46:09+00:00",
+    "atualizado_em": "2026-12-03T19:46:09+00:00"
+   },
+   "registrado_em": "2026-12-03T19:46:09+00:00"
+  },
+  {
+   "id": 635,
+   "entidade": "leitura",
+   "entidade_id": 406,
+   "acao": "criada",
+   "snapshot": {
+    "id": 406,
+    "celebracao_id": 79,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Sl 71(72),1-2.3-4ab.7-8.17 (R. cf. 7)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:46:09+00:00",
+    "atualizado_em": "2026-12-03T19:46:09+00:00"
+   },
+   "registrado_em": "2026-12-03T19:46:09+00:00"
+  },
+  {
+   "id": 636,
+   "entidade": "leitura",
+   "entidade_id": 407,
+   "acao": "criada",
+   "snapshot": {
+    "id": 407,
+    "celebracao_id": 79,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "TODOS",
+    "referencia": "Mt 1,1-17",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T19:46:09+00:00",
+    "atualizado_em": "2026-12-03T19:46:09+00:00"
+   },
+   "registrado_em": "2026-12-03T19:46:09+00:00"
+  },
+  {
+   "id": 637,
+   "entidade": "celebracao",
+   "entidade_id": 76,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "III Terça do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 3 SEMANA"
+   },
+   "registrado_em": "2026-12-03T21:45:34+00:00"
+  },
+  {
+   "id": 638,
+   "entidade": "celebracao",
+   "entidade_id": 77,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "III Quarta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 3 SEMANA"
+   },
+   "registrado_em": "2026-12-03T21:45:34+00:00"
+  },
+  {
+   "id": 639,
+   "entidade": "celebracao",
+   "entidade_id": 78,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "III Quinta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 3 SEMANA"
+   },
+   "registrado_em": "2026-12-03T21:45:34+00:00"
+  },
+  {
+   "id": 640,
+   "entidade": "celebracao",
+   "entidade_id": 75,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "III Segunda do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 3 SEMANA"
+   },
+   "registrado_em": "2026-12-03T21:45:34+00:00"
+  },
+  {
+   "id": 641,
+   "entidade": "celebracao",
+   "entidade_id": 79,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "III Sexta do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO › 3 SEMANA"
+   },
+   "registrado_em": "2026-12-03T21:45:34+00:00"
+  },
+  {
+   "id": 642,
+   "entidade": "leitura",
+   "entidade_id": 408,
+   "acao": "criada",
+   "snapshot": {
+    "id": 408,
+    "celebracao_id": 54,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Is 7,10-14",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:55:46+00:00",
+    "atualizado_em": "2026-12-03T21:55:46+00:00"
+   },
+   "registrado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 643,
+   "entidade": "leitura",
+   "entidade_id": 409,
+   "acao": "criada",
+   "snapshot": {
+    "id": 409,
+    "celebracao_id": 54,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Sl 23(24),1-2.3-4ab.5-6 (R. 7c.10b)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:55:46+00:00",
+    "atualizado_em": "2026-12-03T21:55:46+00:00"
+   },
+   "registrado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 644,
+   "entidade": "leitura",
+   "entidade_id": 410,
+   "acao": "criada",
+   "snapshot": {
+    "id": 410,
+    "celebracao_id": 54,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Rm 1,1-7",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:55:46+00:00",
+    "atualizado_em": "2026-12-03T21:55:46+00:00"
+   },
+   "registrado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 645,
+   "entidade": "leitura",
+   "entidade_id": 411,
+   "acao": "criada",
+   "snapshot": {
+    "id": 411,
+    "celebracao_id": 54,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 1,23",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:55:46+00:00",
+    "atualizado_em": "2026-12-03T21:55:46+00:00"
+   },
+   "registrado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 646,
+   "entidade": "leitura",
+   "entidade_id": 412,
+   "acao": "criada",
+   "snapshot": {
+    "id": 412,
+    "celebracao_id": 54,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "A",
+    "referencia": "Mt 1,18-24",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:55:46+00:00",
+    "atualizado_em": "2026-12-03T21:55:46+00:00"
+   },
+   "registrado_em": "2026-12-03T21:55:46+00:00"
+  },
+  {
+   "id": 647,
+   "entidade": "leitura",
+   "entidade_id": 413,
+   "acao": "criada",
+   "snapshot": {
+    "id": 413,
+    "celebracao_id": 54,
+    "tipo": "primeira",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Mq 5,1-4a",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:58:59+00:00",
+    "atualizado_em": "2026-12-03T21:58:59+00:00"
+   },
+   "registrado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 648,
+   "entidade": "leitura",
+   "entidade_id": 414,
+   "acao": "criada",
+   "snapshot": {
+    "id": 414,
+    "celebracao_id": 54,
+    "tipo": "salmo",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Sl 79(80),2ac.3b.15-16.18-19 (R. 4)",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:58:59+00:00",
+    "atualizado_em": "2026-12-03T21:58:59+00:00"
+   },
+   "registrado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 649,
+   "entidade": "leitura",
+   "entidade_id": 415,
+   "acao": "criada",
+   "snapshot": {
+    "id": 415,
+    "celebracao_id": 54,
+    "tipo": "segunda",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Hb 10,5-10",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:58:59+00:00",
+    "atualizado_em": "2026-12-03T21:58:59+00:00"
+   },
+   "registrado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 650,
+   "entidade": "leitura",
+   "entidade_id": 416,
+   "acao": "criada",
+   "snapshot": {
+    "id": 416,
+    "celebracao_id": 54,
+    "tipo": "aclamacao",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Lc 1,38",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:58:59+00:00",
+    "atualizado_em": "2026-12-03T21:58:59+00:00"
+   },
+   "registrado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 651,
+   "entidade": "leitura",
+   "entidade_id": 417,
+   "acao": "criada",
+   "snapshot": {
+    "id": 417,
+    "celebracao_id": 54,
+    "tipo": "evangelho",
+    "tipo_outro": null,
+    "ciclo": "C",
+    "referencia": "Lc 1,39-45",
+    "observacao": null,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T21:58:59+00:00",
+    "atualizado_em": "2026-12-03T21:58:59+00:00"
+   },
+   "registrado_em": "2026-12-03T21:58:59+00:00"
+  },
+  {
+   "id": 652,
+   "entidade": "celebracao",
+   "entidade_id": 54,
+   "acao": "movida de pasta",
+   "snapshot": {
+    "nome": "Domingo IV do Advento",
+    "de": "(sem pasta)",
+    "para": "ADVENTO"
+   },
+   "registrado_em": "2026-12-03T21:59:14+00:00"
+  },
+  {
+   "id": 653,
+   "entidade": "pasta",
+   "entidade_id": 17,
+   "acao": "criada",
+   "snapshot": {
+    "id": 17,
+    "nome": "Férias",
+    "pai_id": 13,
+    "arquivada": 0,
+    "criado_em": "2026-12-03T22:00:44+00:00",
+    "atualizado_em": "2026-12-03T22:00:44+00:00",
+    "cor": null
+   },
+   "registrado_em": "2026-12-03T22:00:44+00:00"
   }
  ]
 }

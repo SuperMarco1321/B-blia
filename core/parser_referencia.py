@@ -1,6 +1,6 @@
 # core/parser_referencia.py
 # Interpreta referências bíblicas no formato usado pela CNBB e notação comum.
-# Versão rigorosa — com suporte a letras e consulta ao JSON da Bíblia.
+# Versão rigorosa — com suporte a letras, dual de salmos (A/B) e consulta ao JSON da Bíblia.
 
 from utils.livros import normalizar_nome
 from utils.divisao_versiculo import extrair_letra_da_referencia
@@ -155,7 +155,29 @@ def _parse_capitulos_versiculos(livro: str, texto: str) -> list[dict]:
     resultado = []
 
     texto = re.sub(r"\s+", "", texto)
-    texto = re.sub(r"(\d+)\(\d+\)", r"\1", texto)  # Sl 22(23) → 22
+
+    # Notação dual de salmos + subdivisão litúrgica A/B (CNBB)
+    # Casos aceitos:
+    #   18A(19)2-3.4-5     → 18,2-3.4-5
+    #   18A(19),2-3        → 18,2-3
+    #   22(23),1-3         → 22,1-3
+    #   50(51),3-4         → 50,3-4
+    #   115(116B)12-13     → 115,12-13
+    #   115(116B),12-13    → 115,12-13
+    #   18A,2-3            → 18,2-3
+    #   18B(19)            → 18
+    # A letra A/B pode vir antes do parêntese ou dentro dele.
+    texto = re.sub(
+        r"^(\d+)[ABab]?\(\d+[ABab]?\)(,?)(?=\d)",
+        r"\1,",
+        texto,
+        flags=re.IGNORECASE,
+    )
+    # Residual no início (sem versículos depois)
+    texto = re.sub(r"^(\d+)[ABab]?\(\d+[ABab]?\)", r"\1", texto, flags=re.IGNORECASE)
+
+    # Sem parênteses no início: 18A,2-3  ou  18B,8-9
+    texto = re.sub(r"^(\d+)[ABab](?=[,.]|$)", r"\1", texto, flags=re.IGNORECASE)
 
     # =========================================================
     # Caso especial: intervalo entre capítulos diferentes
@@ -293,6 +315,9 @@ if __name__ == "__main__":
         "Jo 1,1-5.9-12b",
         "Hab 1,2-3; 2,2-4",
         "Lc 4,31-37",
+        "Sl 18A(19)2-3.4-5 (R. 5a)",
+        "Sl 115(116B) 12-13.14.17.18-19 (R. 17a)",
+        "Sl 115(116),12-13.14.17.18-19 (R. 17a)",
     ]
 
     for ex in exemplos:
